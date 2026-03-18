@@ -151,7 +151,7 @@ const PORT = parseInt(process.env.PORT) || 3000;
 app.listen(PORT, () => {
   console.log(`\n🌿 Dahlak Furniture server running on http://localhost:${PORT}`);
   console.log(`   Environment: ${process.env.NODE_ENV || 'development'}`);
-  console.log(`   Admin:       http://localhost:${PORT}/#admin\n`);
+  console.log(`   Admin:       http://localhost:${PORT}/admin\n`);
 });
 
 module.exports = app;
