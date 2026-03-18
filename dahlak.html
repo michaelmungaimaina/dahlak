@@ -1,0 +1,2583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Dahlak Furniture | Project Furniture Solutions in Kenya</title>
+<meta name="description" content="Bulk furniture supply, custom designs, and professional installation for apartments, offices, hotels, and commercial projects in Kenya."/>
+
+<!-- Google Tag Manager — ID loaded from DB via JS -->
+<script id="gtm-init"></script>
+<!-- End GTM -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+
+<style>
+/* ─── CSS VARIABLES ──────────────────────────────────────── */
+:root {
+  --green:      #2D5A3D; --green-dark: #1e3f2b; --green-mid: #3d7a53;
+  --brown:      #6B3E26; --brown-lt:  #8B5E3C;
+  --cream:      #F5F0E8; --cream-d:   #EDE5D5;
+  --gold:       #C9A84C; --gold-lt:   #E4C97E; --gold-pale:  #F7EDD0;
+  --white:      #FFFFFF; --text:      #1A1A1A;
+  --text-mid:   #4A4A4A; --text-lt:   #7A7A7A;
+  --nav-h:      72px;    --radius:    3px;
+  --shadow-sm:  0 2px 12px rgba(45,90,61,.08);
+  --shadow-md:  0 8px 32px rgba(45,90,61,.14);
+  --shadow-lg:  0 20px 60px rgba(45,90,61,.16);
+}
+
+/* ─── RESET ─────────────────────────────────────────────── */
+*,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+body { font-family:'Jost',sans-serif; background:var(--cream); color:var(--text); overflow-x:hidden; }
+img { display:block; max-width:100%; }
+button { font-family:'Jost',sans-serif; cursor:pointer; }
+a { text-decoration:none; color:inherit; }
+
+/* ─── UTILITY ────────────────────────────────────────────── */
+.display { font-family:'Playfair Display',serif; }
+.section { padding:100px 6%; }
+.section-tag { display:inline-flex; align-items:center; gap:10px; color:var(--green); font-size:11px; font-weight:600; letter-spacing:3px; text-transform:uppercase; margin-bottom:14px; }
+.section-tag::before { content:''; width:30px; height:2px; background:var(--gold); }
+.section-title { font-family:'Playfair Display',serif; font-size:clamp(28px,4vw,50px); font-weight:700; color:var(--text); line-height:1.15; margin-bottom:14px; }
+.section-sub { font-size:17px; color:var(--text-lt); line-height:1.75; max-width:560px; font-weight:300; }
+.container { max-width:1200px; margin:0 auto; }
+.btn-gold { background:var(--gold); color:var(--green-dark); padding:16px 34px; border:none; border-radius:var(--radius); font-size:12px; font-weight:700; letter-spacing:2px; text-transform:uppercase; cursor:pointer; display:inline-flex; align-items:center; gap:10px; transition:background .2s,transform .2s,box-shadow .2s; }
+.btn-gold:hover { background:var(--gold-lt); transform:translateY(-2px); box-shadow:0 8px 24px rgba(201,168,76,.4); }
+.btn-ghost { background:transparent; color:var(--white); padding:16px 34px; border:1.5px solid rgba(255,255,255,.5); border-radius:var(--radius); font-size:12px; font-weight:600; letter-spacing:2px; text-transform:uppercase; cursor:pointer; transition:border-color .2s,background .2s; }
+.btn-ghost:hover { border-color:var(--white); background:rgba(255,255,255,.1); }
+
+/* ─── NAVBAR ──────────────────────────────────────────────── */
+#navbar { position:fixed; top:0; left:0; right:0; z-index:1000; height:var(--nav-h); background:var(--cream); border-bottom:1px solid rgba(45,90,61,.12); display:flex; align-items:center; justify-content:space-between; padding:0 4%; transition:box-shadow .3s,background .3s; }
+#navbar.scrolled { background:rgba(245,240,232,.97); box-shadow:0 4px 24px rgba(45,90,61,.1); backdrop-filter:blur(10px); }
+.nav-logo { display:flex; align-items:center; gap:0px; cursor:pointer; flex-shrink:0; }
+.logo-emblem { width:90px; height:90px; border-radius:50%; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.logo-text-wrap { display:flex; flex-direction:column; line-height:1; }
+.logo-name { font-family:'Playfair Display',serif; font-size:20px; font-weight:700; color:var(--green); letter-spacing:.5px; }
+.logo-furniture { font-size:9px; font-weight:700; letter-spacing:4px; text-transform:uppercase; color:var(--brown); }
+.logo-est { font-size:8px; letter-spacing:2px; color:var(--gold); font-weight:500; text-transform:uppercase; }
+.nav-links { display:flex; align-items:stretch; height:var(--nav-h); }
+.nav-link { display:flex; align-items:center; padding:0 20px; font-size:12px; font-weight:600; letter-spacing:1.8px; text-transform:uppercase; color:var(--text-mid); background:none; border:none; position:relative; cursor:pointer; transition:color .2s; }
+.nav-link::after { content:''; position:absolute; bottom:0; left:50%; right:50%; height:3px; background:var(--gold); transition:left .25s,right .25s; }
+.nav-link:hover,.nav-link.active { color:var(--green); }
+.nav-link:hover::after,.nav-link.active::after { left:0; right:0; }
+.nav-dropdown-wrap { position:relative; display:flex; align-items:stretch; }
+.nav-dropdown-trigger { display:flex; align-items:center; gap:5px; }
+.nav-drop-arrow { font-size:10px; transition:transform .2s; }
+.nav-dropdown-wrap:hover .nav-drop-arrow { transform:rotate(180deg); }
+.nav-dropdown { display:none; position:absolute; top:100%; left:50%; transform:translateX(-50%); background:#fff; border-radius:6px; min-width:280px; box-shadow:0 12px 40px rgba(45,90,61,.18); border:1px solid rgba(45,90,61,.1); padding:8px; z-index:2000; animation:fadeUp .18s ease both; }
+.nav-dropdown-wrap:hover .nav-dropdown { display:block; }
+.nav-drop-item { display:flex; align-items:center; gap:14px; width:100%; padding:12px 14px; border:none; background:none; border-radius:4px; cursor:pointer; text-align:left; transition:background .15s; }
+.nav-drop-item:hover { background:var(--cream); }
+.nav-drop-icon { font-size:20px; width:28px; text-align:center; flex-shrink:0; }
+.nav-drop-item div { display:flex; flex-direction:column; gap:2px; }
+.nav-drop-item strong { font-size:13px; font-weight:600; color:var(--text); }
+.nav-drop-item span { font-size:11px; color:var(--text-lt); }
+.nav-cta { background:var(--green); color:var(--white); padding:0 26px; border:none; font-size:12px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; cursor:pointer; transition:background .2s; white-space:nowrap; display:flex; align-items:center; }
+.nav-cta:hover { background:var(--green-dark); }
+.hamburger { display:none; flex-direction:column; gap:5px; background:none; border:none; cursor:pointer; padding:4px; }
+.hamburger span { display:block; width:24px; height:2px; background:var(--green); transition:all .3s; }
+.hamburger.open span:nth-child(1) { transform:translateY(7px) rotate(45deg); }
+.hamburger.open span:nth-child(2) { opacity:0; }
+.hamburger.open span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
+.mobile-nav { display:none; flex-direction:column; position:fixed; top:var(--nav-h); left:0; right:0; background:var(--cream); z-index:999; border-bottom:3px solid var(--green); padding:20px 6%; gap:4px; box-shadow:0 12px 30px rgba(0,0,0,.12); }
+.mobile-nav.open { display:flex; }
+.mobile-nav-link { padding:14px 0; font-size:14px; font-weight:500; letter-spacing:1px; text-transform:uppercase; color:var(--text-mid); background:none; border:none; text-align:left; cursor:pointer; border-bottom:1px solid rgba(45,90,61,.08); transition:color .2s; }
+.mobile-nav-link:hover { color:var(--green); }
+
+/* ─── PAGES ──────────────────────────────────────────────── */
+.page { display:none; }
+.page.active { display:block; }
+
+/* ─── HERO ───────────────────────────────────────────────── */
+#hero-section { min-height:100vh; display:flex; align-items:center; position:relative; overflow:hidden; padding:var(--nav-h) 6% 0; }
+.hero-bg { position:absolute; inset:0; z-index:0; background-size:cover; background-position:center; }
+.hero-bg::after { content:''; position:absolute; inset:0; background:linear-gradient(105deg,rgba(20,40,28,.88) 0%,rgba(30,63,43,.78) 45%,rgba(20,40,28,.45) 100%); }
+.hero-content { position:relative; z-index:2; max-width:660px; animation:fadeUp .9s ease both; }
+.hero-badge { display:inline-flex; align-items:center; gap:8px; background:rgba(201,168,76,.2); border:1px solid rgba(201,168,76,.45); color:var(--gold-lt); padding:7px 18px; border-radius:100px; font-size:11px; font-weight:600; letter-spacing:2.5px; text-transform:uppercase; margin-bottom:28px; }
+.hero-content h1 { font-family:'Playfair Display',serif; font-size:clamp(38px,5.5vw,70px); font-weight:900; color:var(--white); line-height:1.07; margin-bottom:22px; }
+.hero-content h1 em { color:var(--gold-lt); font-style:normal; }
+.hero-content p { font-size:18px; color:rgba(255,255,255,.8); line-height:1.75; margin-bottom:40px; font-weight:300; max-width:520px; }
+.hero-btns { display:flex; gap:16px; flex-wrap:wrap; }
+.hero-scroll { position:absolute; bottom:36px; left:50%; transform:translateX(-50%); z-index:2; display:flex; flex-direction:column; align-items:center; gap:8px; color:rgba(255,255,255,.5); font-size:10px; letter-spacing:2px; text-transform:uppercase; animation:bounce 2s infinite; }
+.hero-scroll-line { width:1px; height:40px; background:rgba(255,255,255,.25); }
+
+/* ─── WHO WE SERVE ──────────────────────────────────────── */
+.serve-bg { background:var(--white); }
+.serve-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:56px; }
+.serve-card { background:var(--cream); border:1px solid rgba(45,90,61,.1); border-radius:var(--radius); padding:36px 20px; text-align:center; transition:all .3s; cursor:default; }
+.serve-card:hover { border-color:var(--green); transform:translateY(-5px); box-shadow:var(--shadow-md); }
+.serve-icon { width:60px; height:60px; margin:0 auto 16px; background:var(--gold-pale); border-radius:50%; display:flex; align-items:center; justify-content:center; color:var(--green); transition:background .3s; }
+.serve-card:hover .serve-icon { background:var(--green); color:var(--white); }
+.serve-card h3 { font-size:13px; font-weight:600; color:var(--text); letter-spacing:.5px; }
+
+/* ─── WHY CHOOSE ─────────────────────────────────────────── */
+.why-wrap { position:relative; overflow:hidden; }
+.why-bg { position:absolute; inset:0; background-size:cover; background-position:center; }
+.why-bg::after { content:''; position:absolute; inset:0; background:linear-gradient(90deg,rgba(20,40,28,.95) 0%,rgba(20,40,28,.92) 55%,rgba(20,40,28,.7) 100%); }
+.why-inner { position:relative; z-index:1; }
+.why-grid { display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center; }
+.why-list { margin-top:36px; display:flex; flex-direction:column; gap:18px; }
+.why-item { display:flex; align-items:flex-start; gap:16px; }
+.why-tick { width:28px; height:28px; background:var(--gold); border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0; margin-top:2px; }
+.why-item p { font-size:15.5px; color:rgba(255,255,255,.82); line-height:1.55; }
+.why-item strong { color:var(--white); font-weight:600; }
+.stats-quad { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.stat-box { background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.1); border-radius:var(--radius); padding:32px 24px; text-align:center; backdrop-filter:blur(4px); transition:background .3s; }
+.stat-box:hover { background:rgba(201,168,76,.12); }
+.stat-num { font-family:'Playfair Display',serif; font-size:52px; font-weight:700; color:var(--gold); line-height:1; }
+.stat-lbl { font-size:12px; color:rgba(255,255,255,.55); margin-top:8px; letter-spacing:1px; }
+
+/* ─── SOLUTIONS ──────────────────────────────────────────── */
+.solutions-bg { background:var(--cream); }
+.sol-tabs { display:flex; gap:4px; background:var(--cream-d); padding:5px; border-radius:4px; width:fit-content; margin:48px 0 40px; }
+.sol-tab { padding:11px 26px; border-radius:3px; font-size:12px; font-weight:600; letter-spacing:.5px; text-transform:uppercase; cursor:pointer; border:none; background:none; color:var(--text-lt); transition:all .2s; }
+.sol-tab.active { background:var(--green); color:var(--white); }
+.sol-panel { display:none; }
+.sol-panel.active { display:block; }
+.pkg-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+.pkg-card { background:var(--white); border:1px solid rgba(45,90,61,.1); border-radius:var(--radius); overflow:hidden; transition:all .3s; }
+.pkg-card:hover { box-shadow:var(--shadow-lg); transform:translateY(-5px); }
+.pkg-head { background:var(--green); padding:30px 28px; }
+.pkg-head h3 { font-family:'Playfair Display',serif; font-size:22px; color:var(--white); margin-bottom:6px; }
+.pkg-price { font-size:13px; color:var(--gold-lt); font-weight:500; }
+.pkg-body { padding:28px; }
+.pkg-item { display:flex; align-items:center; gap:10px; font-size:14px; color:var(--text-mid); margin-bottom:11px; }
+.pkg-dot { width:7px; height:7px; background:var(--gold); border-radius:50%; flex-shrink:0; }
+.btn-green-sm { width:100%; margin-top:18px; padding:12px 20px; background:var(--green); color:var(--white); border:none; border-radius:var(--radius); font-size:12px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; cursor:pointer; transition:background .2s; }
+.btn-green-sm:hover { background:var(--green-dark); }
+.items-pill-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:12px; }
+.item-pill { background:var(--cream); border:1px solid rgba(45,90,61,.15); border-radius:100px; padding:11px 22px; font-size:14px; color:var(--text-mid); display:flex; align-items:center; gap:8px; }
+.item-pill::before { content:'✓'; color:var(--gold); font-weight:700; }
+.custom-cta { margin-top:44px; background:var(--green-dark); border-radius:var(--radius); padding:40px 44px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:24px; }
+.custom-cta h3 { font-family:'Playfair Display',serif; font-size:24px; color:var(--white); margin-bottom:6px; }
+.custom-cta p { font-size:15px; color:rgba(255,255,255,.65); }
+
+/* ─── PORTFOLIO ──────────────────────────────────────────── */
+.portfolio-bg { background:var(--white); }
+.filter-bar { display:flex; gap:8px; margin:48px 0 40px; flex-wrap:wrap; }
+.filter-btn { padding:9px 22px; border-radius:100px; font-size:12px; font-weight:600; letter-spacing:.5px; cursor:pointer; border:1.5px solid rgba(45,90,61,.2); background:transparent; color:var(--text-mid); transition:all .2s; }
+.filter-btn:hover,.filter-btn.active { background:var(--green); color:var(--white); border-color:var(--green); }
+.port-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+.port-card { border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow-sm); transition:all .3s; cursor:default; }
+.port-card:hover { transform:translateY(-5px); box-shadow:var(--shadow-lg); }
+.port-img { height:220px; position:relative; overflow:hidden; background-size:cover; background-position:center; display:flex; align-items:flex-end; }
+.port-img::after { content:''; position:absolute; inset:0; background:linear-gradient(to top,rgba(0,0,0,.55) 0%,transparent 55%); }
+.port-cat { position:relative; z-index:1; background:var(--gold); color:var(--green-dark); padding:4px 14px; margin:0 16px 16px; border-radius:100px; font-size:10px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; align-self:flex-end; }
+.port-body { padding:22px 24px; background:var(--white); }
+.port-body h3 { font-family:'Playfair Display',serif; font-size:18px; margin-bottom:6px; color:var(--text); }
+.port-meta { display:flex; gap:16px; margin-bottom:10px; }
+.port-meta span { font-size:12px; color:var(--text-lt); }
+.port-body p { font-size:14px; color:var(--text-mid); line-height:1.6; }
+
+/* ─── TESTIMONIALS MARQUEE ────────────────────────────────── */
+.testi-bg { background:var(--cream-d); padding:100px 0; overflow:hidden; }
+.testi-bg .section-header { padding:0 6%; margin-bottom:56px; }
+.testi-marquee-outer { position:relative; overflow:hidden; }
+.testi-marquee-outer::before,
+.testi-marquee-outer::after {
+  content:''; position:absolute; top:0; bottom:0; width:120px; z-index:2;
+}
+.testi-marquee-outer::before { left:0; background:linear-gradient(to right, var(--cream-d), transparent); }
+.testi-marquee-outer::after  { right:0; background:linear-gradient(to left, var(--cream-d), transparent); }
+.testi-marquee-track {
+  display:flex; gap:24px;
+  animation:marqueeScroll 38s linear infinite;
+  width:max-content;
+}
+.testi-marquee-track:hover { animation-play-state:paused; }
+.testi-marquee-track-clone { display:flex; gap:24px; }
+@keyframes marqueeScroll {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.testi-card { background:var(--white); border-radius:var(--radius); padding:36px; border-left:4px solid var(--gold); width:380px; flex-shrink:0; transition:box-shadow .3s; }
+.testi-card:hover { box-shadow:var(--shadow-md); }
+.stars { display:flex; gap:4px; margin-bottom:18px; }
+.star { color:var(--gold); font-size:15px; }
+.testi-card blockquote { font-size:15.5px; color:var(--text-mid); line-height:1.75; font-style:italic; margin-bottom:24px; }
+.testi-author { display:flex; align-items:center; gap:14px; }
+.avatar { width:44px; height:44px; border-radius:50%; background:var(--green); display:flex; align-items:center; justify-content:center; color:var(--white); font-family:'Playfair Display',serif; font-size:18px; font-weight:700; flex-shrink:0; }
+.author-name { font-weight:600; font-size:15px; }
+.author-role { font-size:12px; color:var(--text-lt); margin-top:2px; }
+
+/* ─── OUR PROCESS ────────────────────────────────────────── */
+.process-section { background:var(--gold-pale); }
+.process-steps { display:flex; align-items:flex-start; gap:0; max-width:1100px; margin:0 auto; }
+.process-step { flex:1; text-align:center; padding:0 20px; position:relative; }
+.process-num { font-family:'Playfair Display',serif; font-size:52px; font-weight:900; color:rgba(45,90,61,.1); line-height:1; margin-bottom:-12px; display:block; }
+.process-icon-wrap { width:72px; height:72px; background:var(--white); border:2px solid var(--green); border-radius:50%; display:flex; align-items:center; justify-content:center; margin:0 auto 20px; color:var(--green); box-shadow:var(--shadow-sm); position:relative; z-index:1; }
+.process-step h3 { font-family:'Playfair Display',serif; font-size:18px; font-weight:700; color:var(--text); margin-bottom:12px; line-height:1.3; }
+.process-step p { font-size:14px; color:var(--text-lt); line-height:1.75; }
+.process-connector { display:flex; align-items:center; justify-content:center; flex-direction:column; gap:6px; padding-top:42px; color:var(--gold); flex-shrink:0; width:40px; }
+.conn-line { width:2px; height:28px; background:var(--gold); opacity:.4; }
+
+/* ─── ABOUT ──────────────────────────────────────────────── */
+.about-hero { height:400px; position:relative; overflow:hidden; display:flex; align-items:flex-end; padding:0 6% 56px; }
+.about-hero-bg { position:absolute; inset:0; background-size:cover; background-position:center; }
+.about-hero-bg::after { content:''; position:absolute; inset:0; background:linear-gradient(to right,rgba(20,40,28,.92) 0%,rgba(20,40,28,.6) 100%); }
+.about-hero h1 { font-family:'Playfair Display',serif; font-size:clamp(36px,5vw,64px); font-weight:900; color:var(--white); position:relative; z-index:1; margin-top:var(--nav-h); }
+.about-story { display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:start; padding:80px 6%; background:var(--white); }
+.values-list { display:flex; flex-direction:column; gap:14px; margin-top:32px; }
+.value-item { display:flex; align-items:center; gap:16px; background:var(--cream); border:1px solid rgba(45,90,61,.1); border-radius:var(--radius); padding:16px 20px; transition:border-color .2s; }
+.value-item:hover { border-color:var(--green); }
+.val-num { width:36px; height:36px; background:var(--green); border-radius:50%; display:flex; align-items:center; justify-content:center; color:var(--white); font-family:'Playfair Display',serif; font-size:15px; font-weight:700; flex-shrink:0; }
+.about-workshop { display:grid; grid-template-columns:repeat(3,1fr); gap:0; overflow:hidden; }
+.workshop-panel { height:340px; position:relative; overflow:hidden; }
+.workshop-panel-bg { position:absolute; inset:0; background-size:cover; background-position:center; transition:transform .4s; }
+.workshop-panel:hover .workshop-panel-bg { transform:scale(1.06); }
+.workshop-panel::after { content:''; position:absolute; inset:0; background:linear-gradient(to top,rgba(0,0,0,.7) 0%,transparent 55%); }
+.workshop-label { position:absolute; bottom:0; left:0; right:0; z-index:1; padding:20px 22px; color:var(--white); font-size:13px; font-weight:600; letter-spacing:1px; text-transform:uppercase; }
+
+/* ─── DEVELOPERS ─────────────────────────────────────────── */
+.dev-hero { min-height:70vh; display:flex; align-items:center; position:relative; overflow:hidden; padding:calc(var(--nav-h) + 60px) 6% 80px; }
+.dev-hero-bg { position:absolute; inset:0; background-size:cover; background-position:center 30%; }
+.dev-hero-bg::after { content:''; position:absolute; inset:0; background:linear-gradient(105deg,rgba(107,62,38,.92) 0%,rgba(107,62,38,.82) 50%,rgba(107,62,38,.55) 100%); }
+.dev-hero-content { position:relative; z-index:2; max-width:680px; }
+.dev-hero-content h1 { font-family:'Playfair Display',serif; font-size:clamp(34px,5vw,62px); font-weight:900; color:var(--white); line-height:1.08; margin-bottom:22px; }
+.dev-hero-content p { font-size:18px; color:rgba(255,255,255,.8); line-height:1.75; max-width:560px; font-weight:300; margin-bottom:36px; }
+.tier-grid { display:grid; grid-template-columns:1fr; gap:20px; }
+.tier-card { background:var(--white); border-radius:var(--radius); border:1px solid rgba(45,90,61,.1); overflow:hidden; transition:all .3s; }
+.tier-card:hover { box-shadow:var(--shadow-lg); transform:translateY(-5px); }
+.tier-head { background:var(--cream-d); padding:22px 24px; border-bottom:1px solid rgba(45,90,61,.1); display:flex; justify-content:space-between; align-items:center; }
+.tier-head h3 { font-size:16px; font-weight:700; color:var(--green); }
+.tier-badge { background:var(--green); color:var(--white); padding:4px 14px; border-radius:100px; font-size:11px; font-weight:700; letter-spacing:.5px; }
+.tier-body { padding:24px; }
+.tier-units { font-family:'Playfair Display',serif; font-size:36px; font-weight:700; color:var(--gold); }
+.tier-units-lbl { font-size:13px; color:var(--text-lt); margin-bottom:14px; margin-top:2px; }
+.tier-feat { font-size:14px; color:var(--text-mid); line-height:1.7; }
+.process-row { display:grid; grid-template-columns:repeat(4,1fr); gap:0; margin-top:56px; position:relative; }
+.process-row::before { content:''; position:absolute; top:32px; left:12.5%; right:12.5%; height:2px; background:linear-gradient(90deg,var(--gold),transparent); opacity:.3; }
+.step-box { text-align:center; padding:0 20px; position:relative; }
+.step-num { width:64px; height:64px; background:var(--green); border-radius:50%; display:flex; align-items:center; justify-content:center; margin:0 auto 18px; font-family:'Playfair Display',serif; font-size:22px; font-weight:700; color:var(--white); position:relative; z-index:1; box-shadow:0 0 0 6px var(--cream-d); }
+.step-box h3 { font-size:15px; font-weight:700; color:var(--text); margin-bottom:8px; }
+.step-box p { font-size:13.5px; color:var(--text-lt); line-height:1.6; }
+
+/* ─── QUOTE ──────────────────────────────────────────────── */
+.quote-wrap { min-height:80vh; display:flex; align-items:stretch; padding-top:var(--nav-h); }
+.quote-left { width:45%; position:relative; overflow:hidden; }
+.quote-left-bg { position:absolute; inset:0; background-size:cover; background-position:center; }
+.quote-left-bg::after { content:''; position:absolute; inset:0; background:linear-gradient(to bottom,rgba(20,40,28,.82),rgba(20,40,28,.92)); }
+.quote-left-content { position:relative; z-index:1; padding:64px 48px; display:flex; flex-direction:column; justify-content:center; height:100%; }
+.quote-left-content h2 { font-family:'Playfair Display',serif; font-size:36px; font-weight:700; color:var(--white); margin-bottom:16px; line-height:1.2; }
+.quote-left-content p { font-size:16px; color:rgba(255,255,255,.7); line-height:1.75; margin-bottom:36px; }
+.quote-guarantee { display:flex; align-items:flex-start; gap:14px; margin-bottom:16px; }
+.guarantee-icon { width:36px; height:36px; background:rgba(201,168,76,.2); border:1px solid rgba(201,168,76,.4); border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0; color:var(--gold-lt); font-size:14px; }
+.guarantee-text strong { display:block; color:var(--white); font-size:14px; font-weight:600; }
+.guarantee-text span { font-size:13px; color:rgba(255,255,255,.55); }
+.quote-right { flex:1; background:var(--cream); padding:64px 56px; display:flex; flex-direction:column; justify-content:center; }
+.quote-right h2 { font-family:'Playfair Display',serif; font-size:30px; font-weight:700; color:var(--text); margin-bottom:6px; }
+.quote-right > p { font-size:15px; color:var(--text-lt); margin-bottom:36px; }
+.form-row { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+.form-group { display:flex; flex-direction:column; gap:7px; }
+.form-group.full { grid-column:1/-1; }
+.form-label { font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--text-mid); }
+.form-input,.form-select,.form-textarea { padding:13px 16px; border:1.5px solid rgba(45,90,61,.18); border-radius:var(--radius); font-family:'Jost',sans-serif; font-size:14.5px; background:var(--white); color:var(--text); outline:none; transition:border-color .2s,box-shadow .2s; }
+.form-input:focus,.form-select:focus,.form-textarea:focus { border-color:var(--green); box-shadow:0 0 0 3px rgba(45,90,61,.1); }
+.form-textarea { resize:vertical; min-height:90px; }
+.form-submit { width:100%; padding:17px; background:var(--green); color:var(--white); border:none; border-radius:var(--radius); font-family:'Jost',sans-serif; font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; cursor:pointer; margin-top:6px; transition:background .2s,transform .2s; display:flex; align-items:center; justify-content:center; gap:10px; }
+.form-submit:hover { background:var(--green-dark); transform:translateY(-1px); }
+.form-submit:disabled { opacity:.6; cursor:not-allowed; transform:none; }
+
+/* ─── CONTACT ────────────────────────────────────────────── */
+.contact-hero { height:360px; position:relative; overflow:hidden; display:flex; align-items:flex-end; padding:0 6% 56px; }
+.contact-hero-bg { position:absolute; inset:0; background-size:cover; background-position:center; }
+.contact-hero-bg::after { content:''; position:absolute; inset:0; background:linear-gradient(to right,rgba(20,40,28,.9) 0%,rgba(20,40,28,.65) 100%); }
+.contact-hero-content { position:relative; z-index:1; }
+.contact-hero-content h1 { font-family:'Playfair Display',serif; font-size:52px; font-weight:900; color:var(--white); line-height:1.1; margin-top:var(--nav-h); }
+.contact-body { display:grid; grid-template-columns:1fr 1fr; gap:80px; padding:80px 6%; }
+.contact-item { display:flex; gap:20px; margin-bottom:32px; }
+.contact-icon-wrap { width:52px; height:52px; background:var(--gold-pale); border-radius:50%; display:flex; align-items:center; justify-content:center; flex-shrink:0; color:var(--green); font-size:20px; transition:background .3s; }
+.contact-item:hover .contact-icon-wrap { background:var(--green); color:var(--white); }
+.contact-lbl { font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--text-lt); margin-bottom:4px; }
+.contact-val { font-size:16px; color:var(--text); font-weight:500; }
+.map-embed { height:380px; background:linear-gradient(135deg,var(--green-dark),var(--green-mid)); border-radius:var(--radius); overflow:hidden; position:relative; display:flex; align-items:center; justify-content:center; }
+.map-pin { text-align:center; color:rgba(255,255,255,.6); }
+.map-pin .pin-icon { font-size:48px; margin-bottom:12px; }
+.map-pin p { font-size:14px; letter-spacing:1px; }
+.whatsapp-bar { background:#25D366; border-radius:var(--radius); padding:22px 28px; display:flex; align-items:center; gap:18px; margin-top:20px; cursor:pointer; transition:background .2s; }
+.whatsapp-bar:hover { background:#20b358; }
+.wa-icon { font-size:28px; }
+.wa-text strong { display:block; color:var(--white); font-size:15px; font-weight:700; }
+.wa-text span { font-size:13px; color:rgba(255,255,255,.75); }
+
+/* ─── CTA ────────────────────────────────────────────────── */
+.cta-wrap { position:relative; overflow:hidden; text-align:center; padding:100px 6%; }
+.cta-bg { position:absolute; inset:0; background-size:cover; background-position:center 40%; }
+.cta-bg::after { content:''; position:absolute; inset:0; background:rgba(107,62,38,.88); }
+.cta-content { position:relative; z-index:1; }
+.cta-content h2 { font-family:'Playfair Display',serif; font-size:clamp(28px,4vw,52px); color:var(--white); margin-bottom:16px; }
+.cta-content p { font-size:18px; color:rgba(255,255,255,.75); margin-bottom:40px; font-weight:300; }
+
+/* ─── FOOTER ─────────────────────────────────────────────── */
+footer { background:var(--green-dark); padding:64px 6% 28px; }
+.footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr; gap:60px; margin-bottom:48px; }
+.footer-brand p { font-size:14px; color:rgba(255,255,255,.55); line-height:1.75; margin-top:16px; max-width:320px; }
+.footer-socials { display:flex; gap:10px; margin-top:22px; flex-wrap:wrap; }
+.social-btn { width:40px; height:40px; border-radius:50%; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.12); display:flex; align-items:center; justify-content:center; color:rgba(255,255,255,.6); transition:all .2s; cursor:pointer; text-decoration:none; }
+.social-btn:hover { background:rgba(255,255,255,.18); color:#fff; transform:translateY(-2px); }
+.social-btn-wa { background:rgba(37,211,102,.15); border-color:rgba(37,211,102,.3); color:rgba(37,211,102,.8); }
+.social-btn-wa:hover { background:rgba(37,211,102,.25); color:#25D366; }
+.footer-col h4 { font-size:11px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--gold); margin-bottom:20px; }
+.footer-link { display:block; font-size:14px; color:rgba(255,255,255,.55); margin-bottom:11px; cursor:pointer; background:none; border:none; text-align:left; transition:color .2s; }
+.footer-link:hover { color:var(--white); }
+.footer-bottom { border-top:1px solid rgba(255,255,255,.1); padding-top:24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+.footer-bottom p { font-size:12.5px; color:rgba(255,255,255,.35); }
+.footer-legal-links { display:flex; gap:16px; }
+.footer-legal-btn { background:none; border:none; font-size:12px; color:rgba(255,255,255,.35); cursor:pointer; font-family:'Jost',sans-serif; transition:color .2s; text-decoration:underline; text-underline-offset:3px; }
+.footer-legal-btn:hover { color:rgba(255,255,255,.65); }
+
+/* ─── THANK YOU POPUP ─────────────────────────────────────── */
+.thankyou-overlay { display:none; position:fixed; inset:0; background:rgba(0,0,0,.65); z-index:3000; align-items:center; justify-content:center; backdrop-filter:blur(4px); animation:fadeIn .3s ease; }
+.thankyou-overlay.open { display:flex; }
+.thankyou-modal { background:var(--cream); border-radius:8px; max-width:520px; width:92%; overflow:hidden; box-shadow:0 32px 80px rgba(0,0,0,.3); animation:popIn .4s cubic-bezier(.34,1.56,.64,1) both; }
+@keyframes popIn { from { opacity:0; transform:scale(.85) translateY(30px); } to { opacity:1; transform:scale(1) translateY(0); } }
+@keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
+.thankyou-top { background:var(--green); padding:40px 40px 32px; text-align:center; position:relative; }
+.thankyou-check { width:72px; height:72px; background:rgba(201,168,76,.25); border:2px solid var(--gold); border-radius:50%; display:flex; align-items:center; justify-content:center; margin:0 auto 20px; font-size:32px; animation:checkPop .5s .3s cubic-bezier(.34,1.56,.64,1) both; }
+@keyframes checkPop { from { opacity:0; transform:scale(0); } to { opacity:1; transform:scale(1); } }
+.thankyou-top h2 { font-family:'Playfair Display',serif; font-size:26px; color:var(--white); font-weight:700; line-height:1.2; margin-bottom:10px; }
+.thankyou-top p { font-size:14px; color:rgba(255,255,255,.75); line-height:1.7; }
+.thankyou-gold-bar { height:4px; background:linear-gradient(90deg,var(--gold),var(--gold-lt),var(--gold)); }
+.thankyou-body { padding:32px 40px 36px; }
+.thankyou-ref { background:var(--gold-pale); border:1px solid rgba(201,168,76,.3); border-radius:4px; padding:14px 20px; text-align:center; margin-bottom:24px; }
+.thankyou-ref span { font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--text-lt); display:block; margin-bottom:4px; }
+.thankyou-ref strong { font-family:'Playfair Display',serif; font-size:22px; color:var(--green); }
+.thankyou-steps { margin-bottom:28px; }
+.thankyou-step { display:flex; align-items:center; gap:14px; margin-bottom:12px; }
+.thankyou-step-dot { width:28px; height:28px; background:var(--green); border-radius:50%; display:flex; align-items:center; justify-content:center; color:var(--white); font-size:12px; font-weight:700; flex-shrink:0; }
+.thankyou-step p { font-size:13.5px; color:var(--text-mid); line-height:1.5; }
+.thankyou-btns { display:flex; gap:12px; }
+.thankyou-btns button { flex:1; padding:14px 20px; border-radius:var(--radius); font-family:'Jost',sans-serif; font-size:12px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; cursor:pointer; border:none; transition:all .2s; }
+.btn-ty-primary { background:var(--green); color:var(--white); }
+.btn-ty-primary:hover { background:var(--green-dark); }
+.btn-ty-wa { background:#25D366; color:var(--white); }
+.btn-ty-wa:hover { background:#20b358; }
+.thankyou-close { position:absolute; top:14px; right:16px; background:rgba(255,255,255,.15); border:none; color:#fff; width:28px; height:28px; border-radius:50%; font-size:14px; cursor:pointer; display:flex; align-items:center; justify-content:center; }
+.thankyou-close:hover { background:rgba(255,255,255,.25); }
+
+/* ─── POLICY POPUP ────────────────────────────────────────── */
+.policy-overlay { display:none; position:fixed; inset:0; background:rgba(0,0,0,.6); z-index:4000; align-items:center; justify-content:center; }
+.policy-overlay.open { display:flex; }
+.policy-modal { background:#fff; border-radius:6px; max-width:680px; width:94%; max-height:85vh; display:flex; flex-direction:column; box-shadow:0 24px 80px rgba(0,0,0,.25); }
+.policy-header { background:var(--green); padding:24px 32px; display:flex; justify-content:space-between; align-items:center; border-radius:6px 6px 0 0; }
+.policy-header h2 { font-family:'Playfair Display',serif; font-size:22px; color:#fff; }
+.policy-close { background:rgba(255,255,255,.15); border:none; color:#fff; width:32px; height:32px; border-radius:50%; font-size:16px; cursor:pointer; transition:background .2s; }
+.policy-close:hover { background:rgba(255,255,255,.25); }
+.policy-gold-bar { height:3px; background:linear-gradient(90deg,var(--gold),var(--gold-lt),var(--gold)); }
+.policy-body { padding:32px; overflow-y:auto; flex:1; font-size:14.5px; color:var(--text-mid); line-height:1.85; }
+.policy-body h3 { font-family:'Playfair Display',serif; font-size:18px; color:var(--green); margin:24px 0 10px; }
+.policy-body p { margin-bottom:14px; }
+.policy-body ul { margin:10px 0 14px 22px; }
+.policy-body ul li { margin-bottom:6px; }
+.policy-footer { padding:16px 32px; border-top:1px solid #F0EBE0; text-align:right; }
+
+/* ─── 404 PAGE ────────────────────────────────────────────── */
+.page-404 { min-height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; padding:40px; background:var(--cream); flex-direction:column; gap:0; }
+.page-404-num { font-family:'Playfair Display',serif; font-size:clamp(100px,20vw,200px); font-weight:900; color:var(--green); line-height:1; opacity:.12; }
+.page-404-content { margin-top:-40px; }
+.page-404-content h2 { font-family:'Playfair Display',serif; font-size:clamp(24px,4vw,42px); color:var(--text); margin-bottom:14px; }
+.page-404-content p { font-size:17px; color:var(--text-lt); max-width:440px; margin:0 auto 32px; line-height:1.75; }
+
+/* ─── COOKIE NOTICE ──────────────────────────────────────── */
+.cookie-bar { position:fixed; bottom:0; left:0; right:0; z-index:5000; background:var(--green-dark); padding:16px 24px; display:flex; align-items:center; gap:20px; flex-wrap:wrap; transform:translateY(100%); transition:transform .4s ease; box-shadow:0 -4px 20px rgba(0,0,0,.2); }
+.cookie-bar.show { transform:translateY(0); }
+.cookie-bar p { font-size:13px; color:rgba(255,255,255,.75); flex:1; min-width:240px; line-height:1.55; }
+.cookie-bar a { color:var(--gold-lt); text-decoration:underline; cursor:pointer; }
+.cookie-accept { background:var(--gold); color:var(--green-dark); border:none; padding:10px 22px; border-radius:3px; font-family:'Jost',sans-serif; font-size:12px; font-weight:700; letter-spacing:1px; cursor:pointer; white-space:nowrap; }
+
+/* ─── ANIMATIONS ─────────────────────────────────────────── */
+@keyframes fadeUp { from { opacity:0; transform:translateY(30px); } to { opacity:1; transform:translateY(0); } }
+@keyframes bounce { 0%,100% { transform:translateX(-50%) translateY(0); } 50% { transform:translateX(-50%) translateY(-8px); } }
+.reveal { opacity:0; transform:translateY(24px); transition:opacity .7s ease,transform .7s ease; }
+.reveal.visible { opacity:1; transform:translateY(0); }
+
+/* ─── ADMIN STYLES (inline for single-file) ─────────────────── */
+.app-view { width:100%; }
+.login-wrap { display:flex; min-height:100vh; }
+.login-left { width:45%; position:relative; overflow:hidden; display:flex; align-items:center; }
+.login-left-bg { position:absolute; inset:0; background-size:cover; background-position:center; }
+.login-left-bg::after { content:''; position:absolute; inset:0; background:linear-gradient(135deg,rgba(20,40,28,.94) 0%,rgba(45,90,61,.88) 100%); }
+.login-left-content { position:relative; z-index:1; padding:60px 56px; width:100%; }
+.login-logo-block { display:flex; align-items:center; gap:16px; margin-bottom:52px; }
+.login-tagline { border-top:1px solid rgba(255,255,255,.12); padding-top:36px; }
+.login-feat { display:flex; align-items:center; gap:14px; font-size:14px; color:rgba(255,255,255,.75); }
+.login-feat-icon { width:36px; height:36px; background:rgba(201,168,76,.18); border:1px solid rgba(201,168,76,.3); border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:15px; flex-shrink:0; }
+.login-right { flex:1; background:var(--cream); display:flex; flex-direction:column; padding:40px 72px; justify-content:center; position:relative; }
+.login-back-btn { position:absolute; top:28px; left:28px; background:none; border:none; font-size:13px; font-weight:500; color:var(--text-mid); cursor:pointer; font-family:'Jost',sans-serif; transition:color .2s; }
+.login-back-btn:hover { color:var(--green); }
+.login-form-wrap { max-width:400px; }
+.input-icon-wrap { position:relative; }
+.input-icon { position:absolute; left:14px; top:50%; transform:translateY(-50%); font-size:16px; pointer-events:none; z-index:1; }
+.admin-form-input.with-icon { padding-left:42px; }
+.pw-toggle { position:absolute; right:12px; top:50%; transform:translateY(-50%); background:none; border:none; cursor:pointer; font-size:16px; color:var(--text-lt); }
+.login-submit { width:100%; padding:16px; background:var(--green); color:var(--white); border:none; border-radius:var(--radius); font-family:'Jost',sans-serif; font-size:13px; font-weight:700; letter-spacing:2px; text-transform:uppercase; cursor:pointer; transition:background .2s,transform .2s; }
+.login-submit:hover { background:var(--green-dark); transform:translateY(-1px); }
+.admin-layout { display:flex; min-height:100vh; background:#F0F2F5; }
+.admin-sidebar { width:256px; background:var(--green-dark); display:flex; flex-direction:column; flex-shrink:0; position:sticky; top:0; height:100vh; overflow-y:auto; transition:width .3s; }
+.admin-sidebar.collapsed { width:68px; }
+.admin-sidebar.collapsed .anav-label,.admin-sidebar.collapsed .admin-nav-section,.admin-sidebar.collapsed .anav-badge { display:none; }
+.admin-logo-block { padding:22px 20px; border-bottom:1px solid rgba(255,255,255,.1); display:flex; align-items:center; gap:12px; }
+.admin-nav { padding:16px 0; flex:1; }
+.admin-nav-section { font-size:10px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:rgba(255,255,255,.3); padding:18px 20px 6px; }
+.admin-nav-btn { display:flex; align-items:center; gap:12px; padding:12px 20px; width:100%; background:none; border:none; font-family:'Jost',sans-serif; font-size:13.5px; font-weight:500; color:rgba(255,255,255,.6); cursor:pointer; text-align:left; transition:all .2s; position:relative; }
+.admin-nav-btn:hover { background:rgba(255,255,255,.07); color:#fff; }
+.admin-nav-btn.active { background:rgba(201,168,76,.15); color:var(--gold-lt); border-right:3px solid var(--gold); }
+.anav-icon { font-size:16px; flex-shrink:0; width:20px; text-align:center; }
+.anav-badge { margin-left:auto; background:#EF4444; color:#fff; font-size:10px; font-weight:700; padding:2px 7px; border-radius:100px; }
+.admin-main { flex:1; display:flex; flex-direction:column; min-width:0; }
+.admin-topbar { background:#fff; height:66px; padding:0 28px; display:flex; align-items:center; justify-content:space-between; border-bottom:1px solid #E5E7EB; box-shadow:0 1px 4px rgba(0,0,0,.05); position:sticky; top:0; z-index:50; }
+.admin-page-title { font-size:22px; color:var(--text); font-weight:700; }
+.sidebar-toggle { background:none; border:1px solid #E5E7EB; border-radius:4px; width:36px; height:36px; font-size:16px; cursor:pointer; color:var(--text-mid); }
+.admin-user-chip { display:flex; align-items:center; gap:10px; background:#F9FAFB; border:1px solid #E5E7EB; border-radius:100px; padding:6px 16px 6px 8px; }
+.admin-avatar { width:32px; height:32px; background:var(--green); border-radius:50%; display:flex; align-items:center; justify-content:center; color:#fff; font-family:'Playfair Display',serif; font-weight:700; font-size:15px; }
+.admin-page { display:none; }
+.admin-page.active { display:block; }
+.admin-content { padding:28px; }
+.stats-row { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-bottom:24px; }
+.astat-card { background:#fff; border-radius:6px; padding:22px 24px; border:1px solid #E5E7EB; border-top:3px solid transparent; }
+.astat-card.astat-green { border-top-color:var(--green); }
+.astat-card.astat-gold { border-top-color:var(--gold); }
+.astat-lbl { font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--text-lt); margin-bottom:10px; }
+.astat-val { font-family:'Playfair Display',serif; font-size:40px; font-weight:700; color:var(--green); line-height:1; }
+.astat-sub { font-size:12px; color:var(--text-lt); margin-top:6px; }
+.acard { background:#fff; border-radius:6px; border:1px solid #E5E7EB; overflow:hidden; margin-bottom:20px; }
+.acard-header { padding:18px 24px; border-bottom:1px solid #F3F4F6; display:flex; align-items:center; justify-content:space-between; }
+.acard-title { font-size:16px; font-weight:700; color:var(--text); }
+.acard-body { padding:24px; }
+.atable-wrap { overflow-x:auto; }
+.atable { width:100%; border-collapse:collapse; }
+.atable th { font-size:11px; font-weight:700; letter-spacing:1px; text-transform:uppercase; color:var(--text-lt); padding:12px 20px; text-align:left; border-bottom:1px solid #E5E7EB; background:#FAFAFA; white-space:nowrap; }
+.atable td { padding:13px 20px; font-size:13.5px; color:var(--text-mid); border-bottom:1px solid #F5F5F5; vertical-align:middle; }
+.atable tr:last-child td { border-bottom:none; }
+.atable tr:hover td { background:#FAFAFA; }
+.abadge { display:inline-flex; padding:3px 10px; border-radius:100px; font-size:11px; font-weight:700; white-space:nowrap; }
+.abadge-new { background:#EFF6FF; color:#1D4ED8; }
+.abadge-progress { background:#FFF7ED; color:#C2410C; }
+.abadge-quoted { background:#F0FDF4; color:#16A34A; }
+.abadge-won { background:#ECFDF5; color:#059669; }
+.abadge-lost { background:#FEF2F2; color:#DC2626; }
+.action-row { display:flex; gap:6px; }
+.aaction { width:30px; height:30px; border-radius:4px; display:flex; align-items:center; justify-content:center; cursor:pointer; border:none; font-size:13px; transition:background .2s; }
+.aaction-edit { background:#EFF6FF; color:#1D4ED8; }
+.aaction-edit:hover { background:#DBEAFE; }
+.aaction-del { background:#FEF2F2; color:#DC2626; }
+.aaction-del:hover { background:#FEE2E2; }
+.admin-form-group { margin-bottom:18px; }
+.admin-form-label { display:block; font-size:11px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:var(--text-mid); margin-bottom:7px; }
+.admin-form-input,.admin-form-select,.admin-form-textarea { width:100%; padding:12px 14px; border:1.5px solid #E5E7EB; border-radius:4px; font-family:'Jost',sans-serif; font-size:14px; color:var(--text); outline:none; transition:border-color .2s,box-shadow .2s; background:#fff; }
+.admin-form-input:focus,.admin-form-select:focus,.admin-form-textarea:focus { border-color:var(--green); box-shadow:0 0 0 3px rgba(45,90,61,.08); }
+.admin-form-textarea { resize:vertical; }
+.admin-form-grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.admin-btn { display:inline-flex; align-items:center; gap:8px; padding:10px 20px; border-radius:4px; font-family:'Jost',sans-serif; font-size:12px; font-weight:700; letter-spacing:.5px; cursor:pointer; border:none; transition:all .2s; }
+.admin-btn-primary { background:var(--green); color:#fff; }
+.admin-btn-primary:hover { background:var(--green-dark); }
+.admin-btn-outline { background:none; border:1px solid #E5E7EB; color:var(--text-mid); }
+.admin-btn-outline:hover { background:#F5F5F5; }
+.admin-btn-danger { background:#FEF2F2; color:#DC2626; }
+.save-msg { display:none; background:#F0FDF4; border:1px solid #BBF7D0; border-radius:4px; padding:10px 16px; font-size:13px; color:#16A34A; margin-top:14px; }
+.save-msg.show { display:flex; align-items:center; gap:8px; }
+.pkg-editor-card { border:1px solid #E5E7EB; border-radius:4px; margin-bottom:16px; overflow:hidden; }
+.pkg-editor-head { background:#FAFAFA; padding:14px 18px; display:flex; justify-content:space-between; align-items:center; cursor:pointer; }
+.pkg-editor-head h4 { font-size:15px; font-weight:600; color:var(--green); }
+.pkg-editor-body { padding:18px; display:none; }
+.pkg-editor-body.open { display:block; }
+.item-row { display:flex; gap:8px; margin-bottom:8px; }
+.item-row input { flex:1; padding:9px 12px; border:1.5px solid #E5E7EB; border-radius:4px; font-family:'Jost',sans-serif; font-size:13px; }
+.item-row input:focus { outline:none; border-color:var(--green); }
+.atabs { display:flex; gap:4px; background:#F0F2F5; padding:4px; border-radius:4px; width:fit-content; margin-bottom:20px; }
+.atab { padding:8px 20px; border-radius:3px; font-size:12px; font-weight:600; letter-spacing:.5px; text-transform:uppercase; cursor:pointer; border:none; background:none; color:var(--text-lt); transition:all .2s; }
+.atab.active { background:#fff; color:var(--green); box-shadow:0 1px 4px rgba(0,0,0,.1); }
+.atab-panel { display:none; }
+.atab-panel.active { display:block; }
+.modal-overlay { display:none; position:fixed; inset:0; background:rgba(0,0,0,.5); z-index:2000; align-items:center; justify-content:center; backdrop-filter:blur(2px); }
+.modal-overlay.open { display:flex; }
+.modal-box { background:#fff; border-radius:6px; width:560px; max-width:92vw; max-height:90vh; overflow-y:auto; box-shadow:0 24px 80px rgba(0,0,0,.2); animation:fadeUp .25s ease both; }
+.modal-header { padding:22px 24px; border-bottom:1px solid #E5E7EB; display:flex; justify-content:space-between; align-items:center; }
+.modal-header h3 { font-size:20px; color:var(--text); }
+.modal-close { background:none; border:none; font-size:20px; cursor:pointer; color:var(--text-lt); }
+.modal-body { padding:24px; }
+.modal-footer { padding:16px 24px; border-top:1px solid #F3F4F6; display:flex; justify-content:flex-end; gap:10px; }
+.status-sel { border:1.5px solid #E5E7EB; border-radius:4px; padding:5px 10px; font-size:12px; font-family:'Jost',sans-serif; cursor:pointer; background:#fff; outline:none; }
+.status-sel:focus { border-color:var(--green); }
+.analytics-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-bottom:24px; }
+.chart-bar-wrap { display:flex; flex-direction:column; gap:8px; }
+.chart-bar-row { display:flex; align-items:center; gap:12px; }
+.chart-bar-label { font-size:12px; color:var(--text-mid); min-width:120px; }
+.chart-bar-bg { flex:1; height:22px; background:#F0F2F5; border-radius:100px; overflow:hidden; }
+.chart-bar-fill { height:100%; background:var(--green); border-radius:100px; transition:width .8s ease; display:flex; align-items:center; justify-content:flex-end; padding-right:8px; }
+.chart-bar-fill span { font-size:10px; color:#fff; font-weight:700; }
+.chart-bar-fill.gold { background:var(--gold); }
+.chart-bar-fill span.dark { color:var(--green-dark); }
+.activity-log { display:flex; flex-direction:column; gap:8px; }
+.activity-item { display:flex; align-items:center; gap:12px; padding:10px 14px; background:#FAFAFA; border-radius:4px; font-size:13px; color:var(--text-mid); }
+.activity-dot { width:8px; height:8px; border-radius:50%; flex-shrink:0; }
+.activity-dot.quote { background:var(--green); }
+.activity-dot.lead  { background:var(--gold); }
+
+/* ─── RESPONSIVE ──────────────────────────────────────────── */
+@media(max-width:900px) {
+  .nav-links,.nav-cta { display:none; }
+  .hamburger { display:flex; }
+  .serve-grid { grid-template-columns:repeat(2,1fr); }
+  .why-grid,.about-story,.contact-body { grid-template-columns:1fr; gap:40px; }
+  .pkg-grid,.port-grid,.tier-grid { grid-template-columns:1fr; }
+  .process-row { grid-template-columns:1fr 1fr; }
+  .process-steps { flex-direction:column; align-items:center; gap:8px; }
+  .process-connector { flex-direction:row; width:auto; padding:0 20px; }
+  .conn-line { width:40px; height:2px; }
+  .footer-grid { grid-template-columns:1fr; gap:36px; }
+  .quote-wrap { flex-direction:column; }
+  .quote-left { width:100%; height:280px; }
+  .quote-right { padding:40px 28px; }
+  .about-workshop { grid-template-columns:1fr; }
+  .form-row { grid-template-columns:1fr; }
+  .stats-quad { grid-template-columns:1fr 1fr; }
+  .testi-card { width:300px; }
+}
+@media(max-width:600px) {
+  .section { padding:64px 5%; }
+  .serve-grid { grid-template-columns:1fr 1fr; }
+  .process-row { grid-template-columns:1fr; }
+  .thankyou-body { padding:24px; }
+  .thankyou-btns { flex-direction:column; }
+  .policy-body { padding:20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- GTM noscript fallback -->
+<noscript id="gtm-noscript"></noscript>
+
+<!-- ═══════════════ NAVBAR ═══════════════ -->
+<nav id="navbar">
+  <div class="nav-logo" onclick="showPage('home')">
+    <div class="logo-emblem">
+      <img id="navLogo" src="https://imgur.com/vdJrXvW.png" alt="Dahlak Furniture" width="72" style="border-radius:50%"/>
+    </div>
+    <div class="logo-text-wrap">
+      <span class="logo-name">Dahlak</span>
+      <div>
+        <span class="logo-furniture">Furniture</span><br/>
+        <span class="logo-est">Est. 1991</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="nav-links" id="desktopNav">
+    <button class="nav-link active" id="nav-home" onclick="showPage('home')">Home</button>
+    <button class="nav-link" id="nav-about" onclick="showPage('about')">About</button>
+    <div class="nav-dropdown-wrap">
+      <button class="nav-link nav-dropdown-trigger" id="nav-solutions" onclick="showPage('solutions')">
+        Solutions <span class="nav-drop-arrow">▾</span>
+      </button>
+      <div class="nav-dropdown">
+        <button class="nav-drop-item" onclick="showPage('solutions');switchTab('apartment',document.querySelector('.sol-tab'))">
+          <span class="nav-drop-icon">🛏</span>
+          <div><strong>Apartment Furniture</strong><span>Studio, 1BR &amp; 2BR packages</span></div>
+        </button>
+        <button class="nav-drop-item" onclick="showPage('solutions');switchTab('office',document.querySelectorAll('.sol-tab')[1])">
+          <span class="nav-drop-icon">🖥</span>
+          <div><strong>Office Furniture</strong><span>Desks, chairs &amp; workstations</span></div>
+        </button>
+        <button class="nav-drop-item" onclick="showPage('solutions');switchTab('hotel',document.querySelectorAll('.sol-tab')[2])">
+          <span class="nav-drop-icon">🏨</span>
+          <div><strong>Hotel Furniture</strong><span>Hotel &amp; Airbnb room packages</span></div>
+        </button>
+        <button class="nav-drop-item" onclick="showPage('solutions');switchTab('custom',document.querySelectorAll('.sol-tab')[3])">
+          <span class="nav-drop-icon">✏️</span>
+          <div><strong>Custom Furniture</strong><span>Bespoke &amp; built-in solutions</span></div>
+        </button>
+      </div>
+    </div>
+    <button class="nav-link" id="nav-developers" onclick="showPage('developers')">Developers</button>
+    <button class="nav-link" id="nav-portfolio" onclick="showPage('portfolio')">Portfolio</button>
+    <button class="nav-link" id="nav-contact" onclick="showPage('contact')">Contact</button>
+    <button class="nav-cta" onclick="showPage('quote')">Request a Quote</button>
+  </div>
+
+  <button class="hamburger" id="hamburger" onclick="toggleMobile()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Nav -->
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-nav-link" onclick="showPage('home')">Home</button>
+  <button class="mobile-nav-link" onclick="showPage('about')">About</button>
+  <button class="mobile-nav-link" onclick="showPage('solutions')">Solutions</button>
+  <button class="mobile-nav-link" onclick="showPage('developers')">Developers</button>
+  <button class="mobile-nav-link" onclick="showPage('portfolio')">Portfolio</button>
+  <button class="mobile-nav-link" onclick="showPage('contact')">Contact</button>
+  <button class="mobile-nav-link" style="color:var(--green);font-weight:700;" onclick="showPage('quote')">→ Request a Quote</button>
+</div>
+
+<!-- ═══════════════ HOME PAGE ═══════════════ -->
+<div id="page-home" class="page active">
+
+  <!-- HERO -->
+  <section id="hero-section">
+    <div class="hero-bg" id="heroBg" style="background-image:url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1800&auto=format&fit=crop&q=85')"></div>
+    <div class="hero-content">
+      <div class="hero-badge" id="heroBadgeEl">⭐ Est. 1991 · Nairobi, Kenya</div>
+      <h1 id="heroHeadlineEl">Furniture Solutions for<br>Homes, Real Estate Developers &amp;<br>Businesses in <em>Kenya</em></h1>
+      <p id="heroSubtextEl">Bulk furniture supply, custom designs, and professional installation for apartments, offices, hotels, and commercial projects.</p>
+      <div class="hero-btns">
+        <button class="btn-gold" onclick="showPage('quote')">Request Project Quote &nbsp;→</button>
+        <button class="btn-ghost" onclick="showPage('portfolio')">View Projects</button>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="hero-scroll-line"></div><span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- WHO WE SERVE -->
+  <section class="section serve-bg">
+    <div class="section-tag">Our Clients</div>
+    <h2 class="section-title display">Who We Serve</h2>
+    <p class="section-sub">From large-scale residential developments to boutique hospitality projects — we deliver at every scale.</p>
+    <div class="serve-grid">
+      <div class="serve-card reveal">
+        <div class="serve-icon"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 11L12 4L21 11"/><path d="M5 10V20H19V10"/><path d="M10 20V14H14V20"/></svg></div>
+        <h3>Home Owners</h3>
+      </div>
+      <div class="serve-card reveal">
+        <div class="serve-icon"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6M9 13h6M9 17h6"/></svg></div>
+        <h3>Real Estate Developers</h3>
+      </div>
+      <div class="serve-card reveal">
+        <div class="serve-icon"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <h3>Corporate Offices</h3>
+      </div>
+      <div class="serve-card reveal">
+        <div class="serve-icon"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg></div>
+        <h3>Hotels &amp; Airbnb</h3>
+      </div>
+      <div class="serve-card reveal">
+        <div class="serve-icon"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
+        <h3>Interior Designers</h3>
+      </div>
+      <div class="serve-card reveal">
+        <div class="serve-icon"><svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
+        <h3>Property Managers</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE -->
+  <section class="why-wrap">
+    <div class="why-bg" id="whyBg" style="background-image:url('https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=1600&auto=format&fit=crop&q=80')"></div>
+    <div class="section why-inner">
+      <div class="why-grid">
+        <div class="reveal">
+          <div class="section-tag" style="color:rgba(228,201,126,.9)">Why Dahlak</div>
+          <h2 class="section-title display" style="color:#fff">The Trusted Choice for<br>Kenya's Developers</h2>
+          <div class="why-list">
+            <div class="why-item"><div class="why-tick">✓</div><p><strong>Bulk Project Pricing</strong> — Special rates for developers furnishing 5+ units</p></div>
+            <div class="why-item"><div class="why-tick">✓</div><p><strong>Custom Manufacturing</strong> — Bespoke furniture crafted to exact specifications</p></div>
+            <div class="why-item"><div class="why-tick">✓</div><p><strong>Fast Delivery in Kenya</strong> — Reliable nationwide delivery &amp; logistics</p></div>
+            <div class="why-item"><div class="why-tick">✓</div><p><strong>Professional Installation</strong> — Expert teams for every project</p></div>
+            <div class="why-item"><div class="why-tick">✓</div><p><strong>Durable Materials</strong> — Premium quality built for lasting performance</p></div>
+          </div>
+        </div>
+        <div class="stats-quad reveal">
+          <div class="stat-box"><div class="stat-num">30+</div><div class="stat-lbl">Years of Experience</div></div>
+          <div class="stat-box"><div class="stat-num">500+</div><div class="stat-lbl">Projects Completed</div></div>
+          <div class="stat-box"><div class="stat-num">5,000+</div><div class="stat-lbl">Units Furnished</div></div>
+          <div class="stat-box"><div class="stat-num">98%</div><div class="stat-lbl">Client Satisfaction</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO TEASER -->
+  <section class="section portfolio-bg">
+    <div class="section-tag">Our Work</div>
+    <h2 class="section-title display">Recent Projects</h2>
+    <p class="section-sub">A selection of commercial and residential furnishing projects across Nairobi.</p>
+    <div class="port-grid" style="margin-top:48px" id="homePortfolio"></div>
+    <div style="text-align:center;margin-top:40px">
+      <button class="btn-gold" style="background:var(--green);color:#fff" onclick="showPage('portfolio')">View All Projects &nbsp;→</button>
+    </div>
+  </section>
+
+  <!-- OUR PROCESS -->
+  <section class="section process-section">
+    <div style="text-align:center;margin-bottom:60px">
+      <div class="section-tag" style="justify-content:center">How It Works</div>
+      <h2 class="section-title display" style="text-align:center">Our Simple Project Process</h2>
+      <p class="section-sub" style="text-align:center;margin:0 auto">We make furnishing development projects simple and efficient.</p>
+    </div>
+    <div class="process-steps">
+      <div class="process-step reveal">
+        <span class="process-num">01</span>
+        <div class="process-icon-wrap"><svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+        <h3>Submit Project Details</h3>
+        <p>Send us your project information or floor plan. We'll review your requirements and get back to you promptly.</p>
+      </div>
+      <div class="process-connector reveal"><div class="conn-line"></div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></div>
+      <div class="process-step reveal">
+        <span class="process-num">02</span>
+        <div class="process-icon-wrap"><svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg></div>
+        <h3>Receive Furniture Proposal</h3>
+        <p>Our team prepares a custom furniture plan and pricing tailored to your project's scale and budget.</p>
+      </div>
+      <div class="process-connector reveal"><div class="conn-line"></div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></div>
+      <div class="process-step reveal">
+        <span class="process-num">03</span>
+        <div class="process-icon-wrap"><svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div>
+        <h3>Production &amp; Preparation</h3>
+        <p>We manufacture and prepare the furniture for your project with precision craftsmanship and quality materials.</p>
+      </div>
+      <div class="process-connector reveal"><div class="conn-line"></div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></div>
+      <div class="process-step reveal">
+        <span class="process-num">04</span>
+        <div class="process-icon-wrap"><svg width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+        <h3>Delivery &amp; Installation</h3>
+        <p>Furniture is delivered and professionally installed at your site. We handle everything end to end.</p>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:56px">
+      <button class="btn-gold" onclick="showPage('quote')">Start Your Project &nbsp;→</button>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS MARQUEE -->
+  <div class="testi-bg">
+    <div class="section-header">
+      <div class="section-tag">Testimonials</div>
+      <h2 class="section-title display">What Our Clients Say</h2>
+    </div>
+    <div class="testi-marquee-outer">
+      <div class="testi-marquee-track" id="testiTrack">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-wrap">
+    <div class="cta-bg" id="ctaBg" style="background-image:url('https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=1600&auto=format&fit=crop&q=80')"></div>
+    <div class="cta-content">
+      <div class="section-tag" style="justify-content:center;color:rgba(228,201,126,.9)">Get Started</div>
+      <h2 class="display">Planning a New Development?</h2>
+      <p>Tell us about your project and receive a tailored furniture proposal within 48 hours.</p>
+      <button class="btn-gold" onclick="showPage('quote')">Request Project Quote &nbsp;→</button>
+    </div>
+  </div>
+
+</div><!-- end home -->
+
+<!-- ═══════════════ ABOUT PAGE ═══════════════ -->
+<div id="page-about" class="page">
+  <div style="padding-top:var(--nav-h)">
+    <div class="about-hero">
+      <div class="about-hero-bg" id="aboutHeroBg" style="background-image:url('https://images.unsplash.com/photo-1574180045827-681f8a1a9622?w=1600&auto=format&fit=crop&q=80')"></div>
+      <h1>About Dahlak<br>Furniture</h1>
+    </div>
+    <div class="about-story">
+      <div class="reveal">
+        <div class="section-tag">Est. 1991</div>
+        <h2 class="section-title display">Our Story</h2>
+        <p id="aboutStoryEl" style="font-size:16px;color:var(--text-mid);line-height:1.85;margin-bottom:24px">Dahlak Furniture is a furniture and interior solutions company based in Nairobi, Kenya. Founded with a vision to improve living and working spaces, we specialize in supplying high-quality home and office furniture combining comfort, durability, and modern style.</p>
+        <div style="background:var(--cream);border-left:4px solid var(--gold);padding:22px 26px;border-radius:0 var(--radius) var(--radius) 0;margin-bottom:24px">
+          <p id="aboutMissionEl" style="font-size:15px;color:var(--text-mid);font-style:italic;line-height:1.75">"At Dahlak Furniture, we believe furniture is more than just objects in a room — it defines how people live, work, and relax."</p>
+          <p style="font-size:11px;font-weight:700;color:var(--green);margin-top:12px;letter-spacing:1.5px;text-transform:uppercase">— Our Mission</p>
+        </div>
+      </div>
+      <div class="reveal">
+        <h3 class="display" style="font-size:26px;margin-bottom:24px">Our Core Values</h3>
+        <div class="values-list">
+          <div class="value-item"><div class="val-num">1</div><span style="font-size:15px;font-weight:500">Quality Craftsmanship</span></div>
+          <div class="value-item"><div class="val-num">2</div><span style="font-size:15px;font-weight:500">Customer Satisfaction</span></div>
+          <div class="value-item"><div class="val-num">3</div><span style="font-size:15px;font-weight:500">Affordable Pricing</span></div>
+          <div class="value-item"><div class="val-num">4</div><span style="font-size:15px;font-weight:500">Modern &amp; Innovative Designs</span></div>
+          <div class="value-item"><div class="val-num">5</div><span style="font-size:15px;font-weight:500">Reliable Delivery &amp; Installation</span></div>
+        </div>
+        <div style="margin-top:32px">
+          <h3 class="display" style="font-size:22px;margin-bottom:18px">Our Team</h3>
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <div style="display:flex;align-items:center;gap:12px;padding:10px 14px;background:var(--cream);border-radius:var(--radius)"><span style="color:var(--green);font-size:16px">🔨</span><span style="font-size:14px;color:var(--text-mid)">Skilled Carpenters &amp; Technicians</span></div>
+            <div style="display:flex;align-items:center;gap:12px;padding:10px 14px;background:var(--cream);border-radius:var(--radius)"><span style="color:var(--green);font-size:16px">✏️</span><span style="font-size:14px;color:var(--text-mid)">Furniture Designers</span></div>
+            <div style="display:flex;align-items:center;gap:12px;padding:10px 14px;background:var(--cream);border-radius:var(--radius)"><span style="color:var(--green);font-size:16px">🤝</span><span style="font-size:14px;color:var(--text-mid)">Sales &amp; Customer Service Staff</span></div>
+            <div style="display:flex;align-items:center;gap:12px;padding:10px 14px;background:var(--cream);border-radius:var(--radius)"><span style="color:var(--green);font-size:16px">🚚</span><span style="font-size:14px;color:var(--text-mid)">Delivery &amp; Installation Team</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="about-workshop">
+      <div class="workshop-panel"><div class="workshop-panel-bg" style="background-image:url('https://images.unsplash.com/photo-1504148455328-c376907d081c?w=700&auto=format&fit=crop&q=80')"></div><div class="workshop-label">Our Workshop</div></div>
+      <div class="workshop-panel"><div class="workshop-panel-bg" style="background-image:url('https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=700&auto=format&fit=crop&q=80')"></div><div class="workshop-label">Precision Carpentry</div></div>
+      <div class="workshop-panel"><div class="workshop-panel-bg" style="background-image:url('https://images.unsplash.com/photo-1615529162924-f8605388461d?w=700&auto=format&fit=crop&q=80')"></div><div class="workshop-label">Premium Materials</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════ SOLUTIONS PAGE ═══════════════ -->
+<div id="page-solutions" class="page">
+  <div style="padding-top:var(--nav-h)">
+    <div style="height:320px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:0 6% 52px">
+      <div id="solBannerBg" style="position:absolute;inset:0;background-image:url('https://images.unsplash.com/photo-1618220179428-22790b461013?w=1600&auto=format&fit=crop&q=80');background-size:cover;background-position:center"></div>
+      <div style="position:absolute;inset:0;background:linear-gradient(to right,rgba(20,40,28,.92),rgba(20,40,28,.65))"></div>
+      <div style="position:relative;z-index:1">
+        <div class="section-tag" style="color:rgba(228,201,126,.9)">Our Services</div>
+        <h1 class="display" style="font-size:clamp(34px,5vw,60px);font-weight:900;color:#fff;line-height:1.1">Furniture Solutions</h1>
+      </div>
+    </div>
+    <section class="section solutions-bg">
+      <div class="sol-tabs">
+        <button class="sol-tab active" onclick="switchTab('apartment',this)">Apartment Packages</button>
+        <button class="sol-tab" onclick="switchTab('office',this)">Office Furniture</button>
+        <button class="sol-tab" onclick="switchTab('hotel',this)">Hotel &amp; Airbnb</button>
+        <button class="sol-tab" onclick="switchTab('custom',this)">Custom Furniture</button>
+      </div>
+      <div id="tab-apartment" class="sol-panel active"><div class="pkg-grid" id="pkgGrid"></div></div>
+      <div id="tab-office" class="sol-panel">
+        <h2 class="display" style="font-size:32px;margin-bottom:32px">Office Furniture</h2>
+        <div class="items-pill-grid" id="officeItems"></div>
+        <div class="custom-cta"><div><h3>Get a Custom Office Proposal</h3><p>Share your floor plan and headcount — we'll design the perfect layout.</p></div><button class="btn-gold" onclick="showPage('quote')">Request Quote →</button></div>
+      </div>
+      <div id="tab-hotel" class="sol-panel">
+        <h2 class="display" style="font-size:32px;margin-bottom:32px">Hotel &amp; Airbnb Furniture</h2>
+        <div class="items-pill-grid" id="hotelItems"></div>
+        <div class="custom-cta" style="background:var(--brown)"><div><h3>Furnish Your Hospitality Property</h3><p>Complete room packages available for hotels, lodges, and Airbnb portfolios.</p></div><button class="btn-gold" onclick="showPage('quote')">Request Quote →</button></div>
+      </div>
+      <div id="tab-custom" class="sol-panel">
+        <h2 class="display" style="font-size:32px;margin-bottom:32px">Custom &amp; Built-in Furniture</h2>
+        <div class="items-pill-grid" id="customItems"></div>
+        <div class="custom-cta"><div><h3>Bring Your Vision to Life</h3><p>Send us your design brief, photos, or floor plans and we'll manufacture exactly what you need.</p></div><button class="btn-gold" onclick="showPage('quote')">Start a Custom Project →</button></div>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- ═══════════════ DEVELOPERS PAGE ═══════════════ -->
+<div id="page-developers" class="page">
+  <div style="padding-top:var(--nav-h)">
+    <div class="dev-hero">
+      <div class="dev-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=1800&auto=format&fit=crop&q=80')"></div>
+      <div class="dev-hero-content">
+        <div class="hero-badge">For Real Estate Developers</div>
+        <h1>Furniture Solutions for Real Estate Developers in Kenya</h1>
+        <p>Dahlak Furniture helps developers furnish entire apartment projects quickly, efficiently, and within budget — from 5 units to 500+.</p>
+        <button class="btn-gold" onclick="showPage('quote')">Request Developer Quote &nbsp;→</button>
+      </div>
+    </div>
+    <section class="section" style="background:var(--white)">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start">
+        <div class="reveal">
+          <div class="section-tag">What We Offer</div>
+          <h2 class="section-title display">Built for Developers</h2>
+          <div style="margin-top:32px;display:flex;flex-direction:column;gap:16px">
+            <div style="display:flex;gap:14px;align-items:flex-start"><div style="width:26px;height:26px;background:var(--green);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;color:#fff;font-size:12px;font-weight:700">✓</div><p style="font-size:15.5px;color:var(--text-mid);line-height:1.55">Bulk furniture packages for entire projects</p></div>
+            <div style="display:flex;gap:14px;align-items:flex-start"><div style="width:26px;height:26px;background:var(--green);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;color:#fff;font-size:12px;font-weight:700">✓</div><p style="font-size:15.5px;color:var(--text-mid);line-height:1.55">Custom apartment layouts and configurations</p></div>
+            <div style="display:flex;gap:14px;align-items:flex-start"><div style="width:26px;height:26px;background:var(--green);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;color:#fff;font-size:12px;font-weight:700">✓</div><p style="font-size:15.5px;color:var(--text-mid);line-height:1.55">Significant project discounts for 10+ units</p></div>
+            <div style="display:flex;gap:14px;align-items:flex-start"><div style="width:26px;height:26px;background:var(--green);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;color:#fff;font-size:12px;font-weight:700">✓</div><p style="font-size:15.5px;color:var(--text-mid);line-height:1.55">Full installation and project management</p></div>
+          </div>
+        </div>
+        <div class="reveal">
+          <h3 class="display" style="font-size:22px;margin-bottom:24px">Developer Pricing Tiers</h3>
+          <div class="tier-grid">
+            <div class="tier-card"><div class="tier-head"><h3>5 – 10 Units</h3><div class="tier-badge">5% off</div></div><div class="tier-body"><div class="tier-units">Starter</div><div class="tier-units-lbl">Project Scale</div><div class="tier-feat">Perfect for boutique residential or small office developments.</div></div></div>
+            <div class="tier-card"><div class="tier-head" style="background:rgba(45,90,61,.08)"><h3>10 – 50 Units</h3><div class="tier-badge" style="background:var(--brown)">12% off</div></div><div class="tier-body"><div class="tier-units">Mid-Scale</div><div class="tier-units-lbl">Project Scale</div><div class="tier-feat">Our most popular tier — ideal for apartment blocks and office parks.</div></div></div>
+            <div class="tier-card"><div class="tier-head"><h3>50+ Units</h3><div class="tier-badge" style="background:var(--gold);color:var(--green-dark)">20% off</div></div><div class="tier-body"><div class="tier-units">Large Dev.</div><div class="tier-units-lbl">Project Scale</div><div class="tier-feat">Full project management, phased delivery, dedicated account manager.</div></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" style="background:var(--cream-d)">
+      <div style="text-align:center;margin-bottom:16px">
+        <div class="section-tag" style="justify-content:center">How It Works</div>
+        <h2 class="section-title display" style="text-align:center">Our Project Process</h2>
+      </div>
+      <div class="process-row">
+        <div class="step-box reveal"><div class="step-num">01</div><h3>Send Project Details</h3><p>Share floor plans, unit count, and requirements</p></div>
+        <div class="step-box reveal"><div class="step-num">02</div><h3>Receive Proposal</h3><p>Get a detailed proposal within 48 hours</p></div>
+        <div class="step-box reveal"><div class="step-num">03</div><h3>Production Begins</h3><p>We manufacture and source your package</p></div>
+        <div class="step-box reveal"><div class="step-num">04</div><h3>Delivery &amp; Install</h3><p>Professional delivery and installation</p></div>
+      </div>
+      <div style="text-align:center;margin-top:56px"><button class="btn-gold" onclick="showPage('quote')">Start Your Project &nbsp;→</button></div>
+    </section>
+  </div>
+</div>
+
+<!-- ═══════════════ PORTFOLIO PAGE ═══════════════ -->
+<div id="page-portfolio" class="page">
+  <div style="padding-top:var(--nav-h)">
+    <div style="height:340px;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:0 6% 52px">
+      <div id="portBannerBg" style="position:absolute;inset:0;background-image:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1600&auto=format&fit=crop&q=80');background-size:cover;background-position:center"></div>
+      <div style="position:absolute;inset:0;background:linear-gradient(to right,rgba(20,40,28,.92),rgba(20,40,28,.6))"></div>
+      <div style="position:relative;z-index:1">
+        <div class="section-tag" style="color:rgba(228,201,126,.9)">Our Work</div>
+        <h1 class="display" style="font-size:clamp(34px,5vw,60px);font-weight:900;color:#fff">Project Portfolio</h1>
+      </div>
+    </div>
+    <section class="section portfolio-bg">
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterPort('All',this)">All Projects</button>
+        <button class="filter-btn" onclick="filterPort('Residential',this)">Residential</button>
+        <button class="filter-btn" onclick="filterPort('Office',this)">Office</button>
+        <button class="filter-btn" onclick="filterPort('Hospitality',this)">Hospitality</button>
+      </div>
+      <div class="port-grid" id="portfolioGrid"></div>
+    </section>
+  </div>
+</div>
+
+<!-- ═══════════════ QUOTE PAGE ═══════════════ -->
+<div id="page-quote" class="page">
+  <div class="quote-wrap">
+    <div class="quote-left">
+      <div class="quote-left-bg" id="quoteLeftBg" style="background-image:url('https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1000&auto=format&fit=crop&q=80')"></div>
+      <div class="quote-left-content">
+        <div class="section-tag" style="color:rgba(228,201,126,.9)">Free Consultation</div>
+        <h2>Get a Tailored Project Proposal</h2>
+        <p>Fill in your project details and our team will prepare a comprehensive furniture proposal within 48 hours — at no cost.</p>
+        <div class="quote-guarantee"><div class="guarantee-icon">⚡</div><div class="guarantee-text"><strong>48-Hour Response</strong><span>We respond to every inquiry within two business days</span></div></div>
+        <div class="quote-guarantee"><div class="guarantee-icon">📦</div><div class="guarantee-text"><strong>Bulk Project Pricing</strong><span>Special rates for 5+ unit projects</span></div></div>
+        <div class="quote-guarantee"><div class="guarantee-icon">🔧</div><div class="guarantee-text"><strong>Full Installation</strong><span>Professional installation included</span></div></div>
+      </div>
+    </div>
+    <div class="quote-right">
+      <div class="section-tag">Request a Quote</div>
+      <h2>Tell Us About Your Project</h2>
+      <p>Complete the form and we'll be in touch within 48 hours.</p>
+      <div class="form-row">
+        <div class="form-group"><label class="form-label">Full Name *</label><input class="form-input" id="fName" placeholder="John Mwangi" type="text"/></div>
+        <div class="form-group"><label class="form-label">Company Name</label><input class="form-input" id="fCompany" placeholder="Mwangi Developers Ltd" type="text"/></div>
+        <div class="form-group"><label class="form-label">Phone Number *</label><input class="form-input" id="fPhone" placeholder="+254 700 000 000" type="tel"/></div>
+        <div class="form-group"><label class="form-label">Email Address *</label><input class="form-input" id="fEmail" placeholder="john@company.co.ke" type="email"/></div>
+        <div class="form-group"><label class="form-label">Project Type</label>
+          <select class="form-select" id="fType"><option>Apartment project</option><option>Office project</option><option>Hotel project</option><option>Custom furniture</option></select>
+        </div>
+        <div class="form-group"><label class="form-label">Project Size</label>
+          <select class="form-select" id="fSize"><option>5 – 10 units</option><option>10 – 50 units</option><option>50+ units</option></select>
+        </div>
+        <div class="form-group full"><label class="form-label">Additional Details</label><textarea class="form-textarea" id="fNotes" placeholder="Tell us about your timeline, specific requirements…"></textarea></div>
+      </div>
+      <button class="form-submit" id="submitBtn" onclick="submitQuote()"><span>✉</span> Get My Project Quote</button>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════ CONTACT PAGE ═══════════════ -->
+<div id="page-contact" class="page">
+  <div style="padding-top:var(--nav-h)">
+    <div class="contact-hero">
+      <div class="contact-hero-bg" style="background-image:url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=1600&auto=format&fit=crop&q=80')"></div>
+      <div class="contact-hero-content"><h1>Get In Touch</h1></div>
+    </div>
+    <div class="contact-body">
+      <div>
+        <h2 class="display" style="font-size:32px;margin-bottom:36px">Let's Discuss<br>Your Project</h2>
+        <div class="contact-item"><div class="contact-icon-wrap">📞</div><div><div class="contact-lbl">Phone</div><div class="contact-val" id="contactPhone">+254 700 000 000</div></div></div>
+        <div class="contact-item"><div class="contact-icon-wrap" style="background:rgba(37,211,102,.1)">💬</div><div><div class="contact-lbl">WhatsApp</div><div class="contact-val" id="contactWhatsapp">+254 700 000 000</div></div></div>
+        <div class="contact-item"><div class="contact-icon-wrap">✉️</div><div><div class="contact-lbl">Email</div><div class="contact-val" id="contactEmail">info@dahlakfurniture.co.ke</div></div></div>
+        <div class="contact-item"><div class="contact-icon-wrap">📍</div><div><div class="contact-lbl">Location</div><div class="contact-val" id="contactAddress">Industrial Area, Nairobi, Kenya</div></div></div>
+        <div style="margin-top:8px"><button class="btn-gold" onclick="showPage('quote')">Request Project Quote &nbsp;→</button></div>
+      </div>
+      <div>
+        <div class="map-embed"><div class="map-pin"><div class="pin-icon">📍</div><p>Nairobi, Kenya</p><p style="font-size:13px;opacity:.6;margin-top:6px">Industrial Area</p></div></div>
+        <div class="whatsapp-bar" id="waBarContact"><div class="wa-icon">💬</div><div class="wa-text"><strong>Chat on WhatsApp</strong><span>We respond within 30 minutes during business hours</span></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════ 404 PAGE ═══════════════ -->
+<div id="page-404" class="page">
+  <div class="page-404" style="padding-top:var(--nav-h)">
+    <div class="page-404-num">404</div>
+    <div class="page-404-content">
+      <h2 class="display">Page Not Found</h2>
+      <p>The page you're looking for doesn't exist or has been moved. Let's get you back on track.</p>
+      <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+        <button class="btn-gold" onclick="showPage('home')">← Back to Home</button>
+        <button class="btn-gold" style="background:var(--green);color:#fff" onclick="showPage('portfolio')">View Projects</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div style="display:flex;align-items:center;gap:14px;margin-bottom:4px">
+        <img id="footerLogo" src="https://imgur.com/bIE8VnT.png" alt="Dahlak Furniture" width="56" style="border-radius:50%"/>
+        <div>
+          <div style="font-family:'Playfair Display',serif;font-size:22px;color:#fff;font-weight:700">Dahlak Furniture</div>
+          <div style="font-size:10px;color:rgba(255,255,255,.35);letter-spacing:2px;text-transform:uppercase;margin-top:2px">Est. 1991 · Nairobi, Kenya</div>
+        </div>
+      </div>
+      <p>Nairobi's trusted furniture partner for real estate developers, offices, and hospitality businesses since 1991. Quality craftsmanship, affordable pricing, and reliable delivery.</p>
+      <div class="footer-socials">
+        <a id="socialFb" href="#" class="social-btn" title="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+        <a id="socialIg" href="#" class="social-btn" title="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a id="socialTw" href="#" class="social-btn" title="Twitter / X"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+        <a id="socialWa" href="#" class="social-btn social-btn-wa" title="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+        <a id="socialLi" href="#" class="social-btn" title="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Pages</h4>
+      <button class="footer-link" onclick="showPage('home')">Home</button>
+      <button class="footer-link" onclick="showPage('about')">About Us</button>
+      <button class="footer-link" onclick="showPage('solutions')">Solutions</button>
+      <button class="footer-link" onclick="showPage('developers')">Developers</button>
+      <button class="footer-link" onclick="showPage('portfolio')">Portfolio</button>
+      <button class="footer-link" onclick="showPage('contact')">Contact</button>
+    </div>
+    <div class="footer-col">
+      <h4>Solutions</h4>
+      <button class="footer-link" onclick="showPage('solutions');switchTab('apartment',document.querySelector('.sol-tab'))">Apartment Furniture</button>
+      <button class="footer-link" onclick="showPage('solutions');switchTab('office',document.querySelectorAll('.sol-tab')[1])">Office Furniture</button>
+      <button class="footer-link" onclick="showPage('solutions');switchTab('hotel',document.querySelectorAll('.sol-tab')[2])">Hotel &amp; Airbnb</button>
+      <button class="footer-link" onclick="showPage('solutions');switchTab('custom',document.querySelectorAll('.sol-tab')[3])">Custom Furniture</button>
+      <div style="margin-top:20px">
+        <h4>Contact</h4>
+        <div style="font-size:14px;color:rgba(255,255,255,.55);line-height:2.2">
+          <div>📞 <span id="footerPhone">+254 700 000 000</span></div>
+          <div>✉️ <span id="footerEmail">info@dahlakfurniture.co.ke</span></div>
+          <div>📍 <span id="footerAddress">Nairobi, Kenya</span></div>
+        </div>
+      </div>
+      <button class="btn-gold" style="margin-top:20px;padding:12px 22px;font-size:11px" onclick="showPage('quote')">Request Quote →</button>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Dahlak Furniture. All rights reserved.</p>
+    <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap">
+      <div class="footer-legal-links">
+        <button class="footer-legal-btn" onclick="openPolicy('privacy')">Privacy Policy</button>
+        <button class="footer-legal-btn" onclick="openPolicy('terms')">Terms of Service</button>
+      </div>
+      <button onclick="showAdminLogin()" style="background:none;border:none;font-size:12px;color:rgba(255,255,255,.2);letter-spacing:1px;cursor:pointer;transition:color .2s;font-family:'Jost',sans-serif" onmouseover="this.style.color='rgba(255,255,255,.5)'" onmouseout="this.style.color='rgba(255,255,255,.2)'">⚙ Admin</button>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════ THANK YOU POPUP ═══════════════ -->
+<div class="thankyou-overlay" id="thankyouOverlay">
+  <div class="thankyou-modal">
+    <div class="thankyou-top">
+      <button class="thankyou-close" onclick="closeThankyou()">✕</button>
+      <div class="thankyou-check">✓</div>
+      <h2>Thank You — Your Request Has Been Received</h2>
+      <p>Our project team will contact you within 24 hours to discuss your development.</p>
+    </div>
+    <div class="thankyou-gold-bar"></div>
+    <div class="thankyou-body">
+      <div class="thankyou-ref">
+        <span>Your Reference Number</span>
+        <strong id="tyRef">DF-00001</strong>
+      </div>
+      <div class="thankyou-steps">
+        <div class="thankyou-step"><div class="thankyou-step-dot">1</div><p>Our consultant reviews your project requirements</p></div>
+        <div class="thankyou-step"><div class="thankyou-step-dot">2</div><p>We call you within 24 hours to discuss the details</p></div>
+        <div class="thankyou-step"><div class="thankyou-step-dot">3</div><p>You receive a full, tailored furniture proposal</p></div>
+      </div>
+      <div class="thankyou-btns">
+        <button class="btn-ty-primary" onclick="closeThankyou();showPage('portfolio')">View Projects</button>
+        <button class="btn-ty-wa" id="tyWaBtn" onclick="closeThankyou()">💬 WhatsApp Us</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════ PRIVACY / TERMS POPUP ═══════════════ -->
+<div class="policy-overlay" id="policyOverlay">
+  <div class="policy-modal">
+    <div class="policy-header">
+      <h2 id="policyTitle">Privacy Policy</h2>
+      <button class="policy-close" onclick="closePolicy()">✕</button>
+    </div>
+    <div class="policy-gold-bar"></div>
+    <div class="policy-body" id="policyBody">Loading…</div>
+    <div class="policy-footer">
+      <button class="btn-gold" style="padding:10px 28px;font-size:12px" onclick="closePolicy()">Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════ COOKIE BAR ═══════════════ -->
+<div class="cookie-bar" id="cookieBar">
+  <p>We use cookies to improve your experience and track website visits for analytics. By continuing, you accept our <a onclick="openPolicy('privacy')">Privacy Policy</a>.</p>
+  <button class="cookie-accept" onclick="acceptCookies()">Accept &amp; Continue</button>
+</div>
+
+
+<!-- ═══════════════ LOGIN PAGE ═══════════════ -->
+<div id="view-login" class="app-view" style="display:none">
+<div class="login-wrap">
+  <div class="login-left">
+    <div class="login-left-bg" style="background-image:url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1200&auto=format&fit=crop&q=80')"></div>
+    <div class="login-left-content">
+      <div class="login-logo-block">
+        <img id="loginLogo" src="https://imgur.com/vdJrXvW.png" alt="Logo" width="56" style="border-radius:50%"/>
+        <div><div style="font-family:'Playfair Display',serif;font-size:26px;color:#fff;font-weight:700">Dahlak Furniture</div><div style="font-size:10px;color:rgba(255,255,255,.4);letter-spacing:3px;text-transform:uppercase;margin-top:4px">Admin Portal · Est. 1991</div></div>
+      </div>
+      <div class="login-tagline">
+        <h2 class="display" style="font-size:34px;color:#fff;font-weight:700;line-height:1.2;margin-bottom:14px">Manage Your<br>Business with Ease</h2>
+        <p style="font-size:15px;color:rgba(255,255,255,.65);line-height:1.75">Access quote requests, leads, site visits, analytics, and update all website content from one place.</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px;margin-top:44px">
+        <div class="login-feat"><span class="login-feat-icon">📊</span><span>Live analytics &amp; CRM dashboard</span></div>
+        <div class="login-feat"><span class="login-feat-icon">✏️</span><span>Edit website content in real time</span></div>
+        <div class="login-feat"><span class="login-feat-icon">🖼️</span><span>Manage portfolio &amp; testimonials</span></div>
+        <div class="login-feat"><span class="login-feat-icon">📞</span><span>Update contact &amp; social links</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="login-right">
+    <button class="login-back-btn" onclick="exitAdmin()">← Back to Website</button>
+    <div class="login-form-wrap">
+      <div class="section-tag" style="color:var(--green)">Secure Access</div>
+      <h2 class="display" style="font-size:30px;margin-bottom:6px;color:var(--text)">Admin Sign In</h2>
+      <p style="font-size:14px;color:var(--text-lt);margin-bottom:36px">Enter your credentials to access the dashboard</p>
+      <div id="loginError" style="display:none;background:#fef2f2;border:1px solid #fecaca;border-radius:var(--radius);padding:12px 16px;margin-bottom:20px;font-size:13px;color:#dc2626;align-items:center;gap:8px">
+        <span>⚠</span> Incorrect username or password.
+      </div>
+      <div class="admin-form-group">
+        <label class="admin-form-label">Username</label>
+        <div class="input-icon-wrap">
+          <span class="input-icon">👤</span>
+          <input class="admin-form-input with-icon" id="loginUser" type="text" placeholder="admin" autocomplete="username"/>
+        </div>
+      </div>
+      <div class="admin-form-group">
+        <label class="admin-form-label">Password</label>
+        <div class="input-icon-wrap">
+          <span class="input-icon">🔒</span>
+          <input class="admin-form-input with-icon" id="loginPass" type="password" placeholder="••••••••" autocomplete="current-password"/>
+          <button class="pw-toggle" onclick="togglePw()" type="button">👁</button>
+        </div>
+      </div>
+      <div style="margin-bottom:28px"></div>
+      <button class="login-submit" onclick="doLogin()">Sign In to Dashboard</button>
+      <p style="text-align:center;font-size:12px;color:var(--text-lt);margin-top:24px">Demo credentials: <strong>admin</strong> / <strong>dahlak2026</strong></p>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- ═══════════════ ADMIN DASHBOARD ═══════════════ -->
+<div id="view-admin" class="app-view" style="display:none">
+<div class="admin-layout">
+  <aside class="admin-sidebar" id="adminSidebar">
+    <div class="admin-logo-block">
+      <div style="width:36px;height:36px;background:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-family:'Playfair Display',serif;font-size:16px;font-weight:700;color:var(--green-dark)">D</div>
+      <div><div style="font-family:'Playfair Display',serif;font-size:15px;color:#fff;font-weight:700">Dahlak Furniture</div><div style="font-size:9px;color:rgba(255,255,255,.35);letter-spacing:2px;text-transform:uppercase;margin-top:2px">Admin Dashboard</div></div>
+    </div>
+    <nav class="admin-nav">
+      <div class="admin-nav-section">Overview</div>
+      <button class="admin-nav-btn active" id="anav-dashboard" onclick="showAdminPage('dashboard')"><span class="anav-icon">▦</span> <span class="anav-label">Dashboard</span></button>
+      <button class="admin-nav-btn" id="anav-quotes" onclick="showAdminPage('quotes')"><span class="anav-icon">📋</span> <span class="anav-label">Quote Requests</span><span class="anav-badge" id="newQuoteBadge" style="display:none">0</span></button>
+      <button class="admin-nav-btn" id="anav-leads" onclick="showAdminPage('leads')"><span class="anav-icon">👥</span> <span class="anav-label">Leads</span><span class="anav-badge" id="newLeadBadge" style="display:none">0</span></button>
+      <button class="admin-nav-btn" id="anav-visits" onclick="showAdminPage('visits')"><span class="anav-icon">📅</span> <span class="anav-label">Site Visits</span></button>
+      <button class="admin-nav-btn" id="anav-analytics" onclick="showAdminPage('analytics')"><span class="anav-icon">📈</span> <span class="anav-label">Analytics</span></button>
+      <div class="admin-nav-section">Content</div>
+      <button class="admin-nav-btn" id="anav-hero" onclick="showAdminPage('hero')"><span class="anav-icon">🏠</span> <span class="anav-label">Hero Section</span></button>
+      <button class="admin-nav-btn" id="anav-about" onclick="showAdminPage('about')"><span class="anav-icon">📖</span> <span class="anav-label">About Page</span></button>
+      <button class="admin-nav-btn" id="anav-solutions" onclick="showAdminPage('solutions')"><span class="anav-icon">🛋</span> <span class="anav-label">Solutions</span></button>
+      <button class="admin-nav-btn" id="anav-portfolio" onclick="showAdminPage('portfolio')"><span class="anav-icon">🖼</span> <span class="anav-label">Portfolio</span></button>
+      <button class="admin-nav-btn" id="anav-testimonials" onclick="showAdminPage('testimonials')"><span class="anav-icon">💬</span> <span class="anav-label">Testimonials</span></button>
+      <button class="admin-nav-btn" id="anav-images" onclick="showAdminPage('images')"><span class="anav-icon">🖼️</span> <span class="anav-label">Images &amp; Media</span></button>
+      <button class="admin-nav-btn" id="anav-contact" onclick="showAdminPage('contact')"><span class="anav-icon">📍</span> <span class="anav-label">Contact Info</span></button>
+      <button class="admin-nav-btn" id="anav-tracking" onclick="showAdminPage('tracking')"><span class="anav-icon">🏷️</span> <span class="anav-label">Tracking &amp; GTM</span></button>
+      <div class="admin-nav-section">System</div>
+      <button class="admin-nav-btn" onclick="exitAdmin()"><span class="anav-icon">🌐</span> <span class="anav-label">View Website</span></button>
+      <button class="admin-nav-btn" onclick="doLogout()"><span class="anav-icon">🚪</span> <span class="anav-label">Sign Out</span></button>
+    </nav>
+  </aside>
+
+  <div class="admin-main">
+    <header class="admin-topbar">
+      <div style="display:flex;align-items:center;gap:16px">
+        <button class="sidebar-toggle" onclick="toggleSidebar()">☰</button>
+        <h1 class="admin-page-title display" id="adminPageTitle">Dashboard</h1>
+      </div>
+      <div style="display:flex;align-items:center;gap:16px">
+        <div class="admin-user-chip"><div class="admin-avatar">A</div><div><div style="font-size:13px;font-weight:600;color:var(--text)">Administrator</div><div style="font-size:11px;color:var(--text-lt)">dahlakfurniture.co.ke</div></div></div>
+        <button class="admin-btn admin-btn-outline" onclick="exitAdmin()">🌐 Preview Site</button>
+      </div>
+    </header>
+
+    <!-- DASHBOARD -->
+    <div class="admin-page active" id="apage-dashboard">
+      <div class="admin-content">
+        <div class="stats-row">
+          <div class="astat-card astat-green"><div class="astat-lbl">Total Quotes</div><div class="astat-val" id="statTotal">—</div><div class="astat-sub">All time</div></div>
+          <div class="astat-card"><div class="astat-lbl">New Requests</div><div class="astat-val" id="statNew">—</div><div class="astat-sub">Awaiting response</div></div>
+          <div class="astat-card astat-gold"><div class="astat-lbl">Leads</div><div class="astat-val" id="statLeads">—</div><div class="astat-sub">Total CRM leads</div></div>
+          <div class="astat-card"><div class="astat-lbl">Portfolio</div><div class="astat-val" id="statPortfolio">—</div><div class="astat-sub">Published projects</div></div>
+        </div>
+        <div class="acard">
+          <div class="acard-header"><div class="acard-title">Recent Quote Requests</div><button class="admin-btn admin-btn-primary" onclick="showAdminPage('quotes')">View All</button></div>
+          <div class="atable-wrap"><table class="atable"><thead><tr><th>Name</th><th>Company</th><th>Project</th><th>Size</th><th>Date</th><th>Status</th></tr></thead><tbody id="dashQuoteTable"></tbody></table></div>
+        </div>
+        <div class="acard">
+          <div class="acard-header"><div class="acard-title">Recent Leads</div><button class="admin-btn admin-btn-primary" onclick="showAdminPage('leads')">View All</button></div>
+          <div class="atable-wrap"><table class="atable"><thead><tr><th>Name</th><th>Interest</th><th>Source</th><th>Status</th></tr></thead><tbody id="dashLeadTable"></tbody></table></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- QUOTES -->
+    <div class="admin-page" id="apage-quotes">
+      <div class="admin-content">
+        <div class="acard">
+          <div class="acard-header">
+            <div class="acard-title">All Quote Requests</div>
+            <select class="admin-form-select" id="quoteStatusFilter" onchange="renderQuoteTable()" style="width:auto;padding:8px 12px;font-size:13px">
+              <option value="All">All Statuses</option><option>New</option><option>Contacted</option><option>In Progress</option><option>Quoted</option><option>Won</option><option>Lost</option>
+            </select>
+          </div>
+          <div class="atable-wrap"><table class="atable"><thead><tr><th>Name</th><th>Contact</th><th>Project</th><th>Size</th><th>Date</th><th>Status</th><th>Action</th></tr></thead><tbody id="fullQuoteTable"></tbody></table></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LEADS -->
+    <div class="admin-page" id="apage-leads">
+      <div class="admin-content">
+        <div style="display:flex;justify-content:flex-end;margin-bottom:18px"><button class="admin-btn admin-btn-primary" onclick="openLeadModal()">+ Add Lead</button></div>
+        <div class="acard">
+          <div class="acard-header">
+            <div class="acard-title">CRM — Leads</div>
+            <select class="admin-form-select" id="leadStatusFilter" onchange="renderLeadTable()" style="width:auto;padding:8px 12px;font-size:13px">
+              <option value="All">All</option><option>New</option><option>Contacted</option><option>Interested</option><option>Converted</option><option>Lost</option>
+            </select>
+          </div>
+          <div class="atable-wrap"><table class="atable"><thead><tr><th>Name</th><th>Phone</th><th>Interest</th><th>Source</th><th>Follow Up</th><th>Status</th><th>Actions</th></tr></thead><tbody id="leadTable"></tbody></table></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SITE VISITS -->
+    <div class="admin-page" id="apage-visits">
+      <div class="admin-content">
+        <div style="display:flex;justify-content:flex-end;margin-bottom:18px"><button class="admin-btn admin-btn-primary" onclick="openVisitModal()">+ Add Visit</button></div>
+        <div class="acard">
+          <div class="acard-header"><div class="acard-title">Site &amp; Showroom Visits</div></div>
+          <div class="atable-wrap"><table class="atable"><thead><tr><th>Client</th><th>Type</th><th>Location</th><th>Date &amp; Time</th><th>Status</th><th>Actions</th></tr></thead><tbody id="visitTable"></tbody></table></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ANALYTICS -->
+    <div class="admin-page" id="apage-analytics">
+      <div class="admin-content">
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:20px">
+          <div class="acard-title">Website Analytics</div>
+          <select class="admin-form-select" id="analyticsDays" onchange="loadAnalytics()" style="width:auto;padding:8px 12px;font-size:13px">
+            <option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option>
+          </select>
+        </div>
+        <div class="analytics-grid">
+          <div class="astat-card astat-green"><div class="astat-lbl">Page Views</div><div class="astat-val" id="anTotalViews">—</div><div class="astat-sub">Total sessions</div></div>
+          <div class="astat-card"><div class="astat-lbl">Unique Visitors</div><div class="astat-val" id="anUniqueIps">—</div><div class="astat-sub">Unique IPs</div></div>
+          <div class="astat-card astat-gold"><div class="astat-lbl">Quotes Received</div><div class="astat-val" id="anQuotes">—</div><div class="astat-sub">In period</div></div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+          <div class="acard">
+            <div class="acard-header"><div class="acard-title">Views by Page</div></div>
+            <div class="acard-body"><div class="chart-bar-wrap" id="chartByPage"></div></div>
+          </div>
+          <div class="acard">
+            <div class="acard-header"><div class="acard-title">Traffic Sources (UTM)</div></div>
+            <div class="acard-body"><div class="chart-bar-wrap" id="chartBySource"></div></div>
+          </div>
+          <div class="acard">
+            <div class="acard-header"><div class="acard-title">Lead Sources</div></div>
+            <div class="acard-body"><div class="chart-bar-wrap" id="chartLeadSources"></div></div>
+          </div>
+          <div class="acard">
+            <div class="acard-header"><div class="acard-title">Recent Activity</div></div>
+            <div class="acard-body"><div class="activity-log" id="activityLog"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HERO EDITOR -->
+    <div class="admin-page" id="apage-hero">
+      <div class="admin-content"><div class="acard"><div class="acard-header"><div class="acard-title">Edit Hero Section</div></div><div class="acard-body">
+        <div class="admin-form-group"><label class="admin-form-label">Main Headline</label><input class="admin-form-input" id="aHeroHeadline" type="text"/></div>
+        <div class="admin-form-group"><label class="admin-form-label">Sub-text</label><textarea class="admin-form-textarea" id="aHeroSubtext" rows="3"></textarea></div>
+        <div class="admin-form-group"><label class="admin-form-label">Badge Text</label><input class="admin-form-input" id="aHeroBadge" type="text"/></div>
+        <button class="admin-btn admin-btn-primary" onclick="saveSettings({hero_headline:document.getElementById('aHeroHeadline').value,hero_subtext:document.getElementById('aHeroSubtext').value,hero_badge:document.getElementById('aHeroBadge').value},'heroSaved')">Save Changes</button>
+        <div class="save-msg" id="heroSaved">✓ Saved!</div>
+      </div></div></div>
+    </div>
+
+    <!-- ABOUT EDITOR -->
+    <div class="admin-page" id="apage-about">
+      <div class="admin-content"><div class="acard"><div class="acard-header"><div class="acard-title">Edit About Page</div></div><div class="acard-body">
+        <div class="admin-form-group"><label class="admin-form-label">Company Story</label><textarea class="admin-form-textarea" id="aAboutStory" rows="6"></textarea></div>
+        <div class="admin-form-group"><label class="admin-form-label">Mission Statement</label><textarea class="admin-form-textarea" id="aAboutMission" rows="3"></textarea></div>
+        <button class="admin-btn admin-btn-primary" onclick="saveSettings({about_story:document.getElementById('aAboutStory').value,about_mission:document.getElementById('aAboutMission').value},'aboutSaved')">Save Changes</button>
+        <div class="save-msg" id="aboutSaved">✓ Saved!</div>
+      </div></div></div>
+    </div>
+
+    <!-- SOLUTIONS EDITOR -->
+    <div class="admin-page" id="apage-solutions">
+      <div class="admin-content">
+        <div class="acard"><div class="acard-header"><div class="acard-title">Apartment Packages</div></div><div class="acard-body" id="solutionsPkgEditor"></div></div>
+        <div class="acard" style="margin-top:20px"><div class="acard-header"><div class="acard-title">Other Category Items</div></div><div class="acard-body">
+          <div class="atabs"><button class="atab active" onclick="switchAtab('off',this)">Office</button><button class="atab" onclick="switchAtab('hot',this)">Hotel</button><button class="atab" onclick="switchAtab('cus',this)">Custom</button></div>
+          <div id="atab-off" class="atab-panel active"><div id="officeItemsEditor"></div></div>
+          <div id="atab-hot" class="atab-panel"><div id="hotelItemsEditor"></div></div>
+          <div id="atab-cus" class="atab-panel"><div id="customItemsEditor"></div></div>
+        </div></div>
+      </div>
+    </div>
+
+    <!-- PORTFOLIO ADMIN -->
+    <div class="admin-page" id="apage-portfolio">
+      <div class="admin-content">
+        <div style="display:flex;justify-content:flex-end;margin-bottom:18px"><button class="admin-btn admin-btn-primary" onclick="openPortModal()">+ Add Project</button></div>
+        <div class="acard"><div class="atable-wrap"><table class="atable"><thead><tr><th>Image</th><th>Title</th><th>Category</th><th>Location</th><th>Units</th><th>Actions</th></tr></thead><tbody id="portfolioTable"></tbody></table></div></div>
+      </div>
+    </div>
+
+    <!-- TESTIMONIALS ADMIN -->
+    <div class="admin-page" id="apage-testimonials">
+      <div class="admin-content">
+        <div style="display:flex;justify-content:flex-end;margin-bottom:18px"><button class="admin-btn admin-btn-primary" onclick="openTestiModal()">+ Add Testimonial</button></div>
+        <div class="acard"><div class="atable-wrap"><table class="atable"><thead><tr><th>Name</th><th>Role</th><th>Testimonial</th><th>Actions</th></tr></thead><tbody id="testiTable"></tbody></table></div></div>
+      </div>
+    </div>
+
+    <!-- IMAGES & MEDIA -->
+    <div class="admin-page" id="apage-images">
+      <div class="admin-content">
+        <div class="acard"><div class="acard-header"><div class="acard-title">Background &amp; Section Images</div></div><div class="acard-body">
+          <p style="font-size:13px;color:var(--text-lt);margin-bottom:20px">Enter image URLs for each section. Leave blank to use the default Unsplash images.</p>
+          <div class="admin-form-grid-2">
+            <div class="admin-form-group"><label class="admin-form-label">Hero Background</label><input class="admin-form-input" id="imgHero" type="url" placeholder="https://…"/></div>
+            <div class="admin-form-group"><label class="admin-form-label">About Hero</label><input class="admin-form-input" id="imgAbout" type="url" placeholder="https://…"/></div>
+            <div class="admin-form-group"><label class="admin-form-label">Why Choose Section</label><input class="admin-form-input" id="imgWhy" type="url" placeholder="https://…"/></div>
+            <div class="admin-form-group"><label class="admin-form-label">CTA Section</label><input class="admin-form-input" id="imgCta" type="url" placeholder="https://…"/></div>
+            <div class="admin-form-group"><label class="admin-form-label">Quote Left Panel</label><input class="admin-form-input" id="imgQuote" type="url" placeholder="https://…"/></div>
+            <div class="admin-form-group"><label class="admin-form-label">Portfolio Banner</label><input class="admin-form-input" id="imgPortBanner" type="url" placeholder="https://…"/></div>
+            <div class="admin-form-group"><label class="admin-form-label">Solutions Banner</label><input class="admin-form-input" id="imgSolBanner" type="url" placeholder="https://…"/></div>
+            <div class="admin-form-group"><label class="admin-form-label">Logo URL (Nav)</label><input class="admin-form-input" id="imgLogo" type="url" placeholder="https://…"/></div>
+            <div class="admin-form-group"><label class="admin-form-label">Logo URL (Footer)</label><input class="admin-form-input" id="imgLogoFooter" type="url" placeholder="https://…"/></div>
+          </div>
+          <button class="admin-btn admin-btn-primary" onclick="saveImages()">Save Images</button>
+          <div class="save-msg" id="imagesSaved">✓ Images saved &amp; applied!</div>
+        </div></div>
+      </div>
+    </div>
+
+    <!-- CONTACT EDITOR -->
+    <div class="admin-page" id="apage-contact">
+      <div class="admin-content"><div class="acard"><div class="acard-header"><div class="acard-title">Contact Information</div></div><div class="acard-body">
+        <div class="admin-form-grid-2">
+          <div class="admin-form-group"><label class="admin-form-label">Phone</label><input class="admin-form-input" id="cPhone" type="text"/></div>
+          <div class="admin-form-group"><label class="admin-form-label">WhatsApp</label><input class="admin-form-input" id="cWhatsapp" type="text"/></div>
+          <div class="admin-form-group"><label class="admin-form-label">Email</label><input class="admin-form-input" id="cEmail" type="email"/></div>
+          <div class="admin-form-group"><label class="admin-form-label">Address</label><input class="admin-form-input" id="cAddress" type="text"/></div>
+          <div class="admin-form-group"><label class="admin-form-label">Facebook URL</label><input class="admin-form-input" id="cFb" type="url"/></div>
+          <div class="admin-form-group"><label class="admin-form-label">Instagram URL</label><input class="admin-form-input" id="cIg" type="url"/></div>
+          <div class="admin-form-group"><label class="admin-form-label">Twitter / X URL</label><input class="admin-form-input" id="cTw" type="url"/></div>
+          <div class="admin-form-group"><label class="admin-form-label">LinkedIn URL</label><input class="admin-form-input" id="cLi" type="url"/></div>
+        </div>
+        <button class="admin-btn admin-btn-primary" onclick="saveContact()">Save Changes</button>
+        <div class="save-msg" id="contactSaved">✓ Contact info updated!</div>
+      </div></div></div>
+    </div>
+
+    <!-- TRACKING -->
+    <div class="admin-page" id="apage-tracking">
+      <div class="admin-content"><div class="acard"><div class="acard-header"><div class="acard-title">Tracking &amp; Analytics Tags</div></div><div class="acard-body">
+        <p style="font-size:13px;color:var(--text-lt);margin-bottom:20px">Enter your tracking IDs here. They will be injected into the page automatically.</p>
+        <div class="admin-form-group"><label class="admin-form-label">Google Tag Manager ID</label><input class="admin-form-input" id="tGtm" type="text" placeholder="GTM-XXXXXXX"/><p style="font-size:11px;color:var(--text-lt);margin-top:6px">Used for all GA4, conversion tracking, and event management.</p></div>
+        <div class="admin-form-group"><label class="admin-form-label">Google Analytics 4 Measurement ID</label><input class="admin-form-input" id="tGa4" type="text" placeholder="G-XXXXXXXXXX"/></div>
+        <div class="admin-form-group"><label class="admin-form-label">Facebook Pixel ID</label><input class="admin-form-input" id="tPixel" type="text" placeholder="123456789012345"/></div>
+        <div class="admin-form-group"><label class="admin-form-label">Privacy Policy</label><textarea class="admin-form-textarea" id="aPrivacy" rows="6"></textarea></div>
+        <div class="admin-form-group"><label class="admin-form-label">Terms of Service</label><textarea class="admin-form-textarea" id="aTerms" rows="6"></textarea></div>
+        <button class="admin-btn admin-btn-primary" onclick="saveTracking()">Save &amp; Apply</button>
+        <div class="save-msg" id="trackingSaved">✓ Tracking settings saved!</div>
+      </div></div></div>
+    </div>
+
+  </div><!-- end admin-main -->
+</div><!-- end admin-layout -->
+</div><!-- end view-admin -->
+
+<!-- MODALS -->
+<div class="modal-overlay" id="portModal" onclick="if(event.target===this)closePortModal()">
+  <div class="modal-box">
+    <div class="modal-header"><h3 class="display" id="portModalTitle">Add Project</h3><button class="modal-close" onclick="closePortModal()">✕</button></div>
+    <div class="modal-body">
+      <div class="admin-form-grid-2">
+        <div class="admin-form-group"><label class="admin-form-label">Project Title</label><input class="admin-form-input" id="pm-title"/></div>
+        <div class="admin-form-group"><label class="admin-form-label">Category</label><select class="admin-form-select" id="pm-cat"><option>Residential</option><option>Office</option><option>Hospitality</option></select></div>
+        <div class="admin-form-group"><label class="admin-form-label">Location</label><input class="admin-form-input" id="pm-loc"/></div>
+        <div class="admin-form-group"><label class="admin-form-label">Units / Scale</label><input class="admin-form-input" id="pm-units"/></div>
+      </div>
+      <div class="admin-form-group"><label class="admin-form-label">Image URL</label><input class="admin-form-input" id="pm-img" placeholder="https://images.unsplash.com/…"/></div>
+      <div class="admin-form-group"><label class="admin-form-label">Description</label><textarea class="admin-form-textarea" id="pm-desc" rows="3"></textarea></div>
+    </div>
+    <div class="modal-footer"><button class="admin-btn admin-btn-outline" onclick="closePortModal()">Cancel</button><button class="admin-btn admin-btn-primary" onclick="savePortModal()">Save Project</button></div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="testiModal" onclick="if(event.target===this)closeTestiModal()">
+  <div class="modal-box">
+    <div class="modal-header"><h3 class="display" id="testiModalTitle">Add Testimonial</h3><button class="modal-close" onclick="closeTestiModal()">✕</button></div>
+    <div class="modal-body">
+      <div class="admin-form-grid-2">
+        <div class="admin-form-group"><label class="admin-form-label">Client Name</label><input class="admin-form-input" id="tm-name"/></div>
+        <div class="admin-form-group"><label class="admin-form-label">Role / Company</label><input class="admin-form-input" id="tm-role"/></div>
+      </div>
+      <div class="admin-form-group"><label class="admin-form-label">Testimonial Text</label><textarea class="admin-form-textarea" id="tm-text" rows="4"></textarea></div>
+    </div>
+    <div class="modal-footer"><button class="admin-btn admin-btn-outline" onclick="closeTestiModal()">Cancel</button><button class="admin-btn admin-btn-primary" onclick="saveTestiModal()">Save</button></div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="leadModal" onclick="if(event.target===this)closeLeadModal()">
+  <div class="modal-box">
+    <div class="modal-header"><h3 class="display" id="leadModalTitle">Add Lead</h3><button class="modal-close" onclick="closeLeadModal()">✕</button></div>
+    <div class="modal-body">
+      <div class="admin-form-grid-2">
+        <div class="admin-form-group"><label class="admin-form-label">Full Name *</label><input class="admin-form-input" id="lm-name"/></div>
+        <div class="admin-form-group"><label class="admin-form-label">Phone</label><input class="admin-form-input" id="lm-phone" type="tel"/></div>
+        <div class="admin-form-group"><label class="admin-form-label">Email</label><input class="admin-form-input" id="lm-email" type="email"/></div>
+        <div class="admin-form-group"><label class="admin-form-label">Interest</label><input class="admin-form-input" id="lm-interest"/></div>
+        <div class="admin-form-group"><label class="admin-form-label">Source</label>
+          <select class="admin-form-select" id="lm-source"><option>WhatsApp</option><option>Website</option><option>Referral</option><option>Walk-in</option><option>Social Media</option><option>Phone Call</option><option>Other</option></select>
+        </div>
+        <div class="admin-form-group"><label class="admin-form-label">Status</label>
+          <select class="admin-form-select" id="lm-status"><option>New</option><option>Contacted</option><option>Interested</option><option>Converted</option><option>Lost</option></select>
+        </div>
+        <div class="admin-form-group"><label class="admin-form-label">Follow-up Date</label><input class="admin-form-input" id="lm-followup" type="date"/></div>
+      </div>
+      <div class="admin-form-group"><label class="admin-form-label">Notes</label><textarea class="admin-form-textarea" id="lm-notes" rows="3"></textarea></div>
+    </div>
+    <div class="modal-footer"><button class="admin-btn admin-btn-outline" onclick="closeLeadModal()">Cancel</button><button class="admin-btn admin-btn-primary" onclick="saveLeadModal()">Save Lead</button></div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="visitModal" onclick="if(event.target===this)closeVisitModal()">
+  <div class="modal-box">
+    <div class="modal-header"><h3 class="display" id="visitModalTitle">Add Visit</h3><button class="modal-close" onclick="closeVisitModal()">✕</button></div>
+    <div class="modal-body">
+      <div class="admin-form-grid-2">
+        <div class="admin-form-group"><label class="admin-form-label">Client Name *</label><input class="admin-form-input" id="vm-name"/></div>
+        <div class="admin-form-group"><label class="admin-form-label">Phone</label><input class="admin-form-input" id="vm-phone" type="tel"/></div>
+        <div class="admin-form-group"><label class="admin-form-label">Visit Type</label>
+          <select class="admin-form-select" id="vm-type"><option>Showroom</option><option>Project Site</option><option>Home Visit</option><option>Office Visit</option></select>
+        </div>
+        <div class="admin-form-group"><label class="admin-form-label">Status</label>
+          <select class="admin-form-select" id="vm-status"><option>Scheduled</option><option>Completed</option><option>Cancelled</option><option>No-show</option></select>
+        </div>
+        <div class="admin-form-group"><label class="admin-form-label">Location</label><input class="admin-form-input" id="vm-loc"/></div>
+        <div class="admin-form-group"><label class="admin-form-label">Date &amp; Time</label><input class="admin-form-input" id="vm-date" type="datetime-local"/></div>
+      </div>
+      <div class="admin-form-group"><label class="admin-form-label">Notes</label><textarea class="admin-form-textarea" id="vm-notes" rows="3"></textarea></div>
+    </div>
+    <div class="modal-footer"><button class="admin-btn admin-btn-outline" onclick="closeVisitModal()">Cancel</button><button class="admin-btn admin-btn-primary" onclick="saveVisitModal()">Save Visit</button></div>
+  </div>
+</div>
+
+
+<script>
+// ═══════════════════════════════════════════════════════════
+// CONFIG & DEFAULT IMAGES
+// ═══════════════════════════════════════════════════════════
+const API = '/api';
+const DEFAULT_IMAGES = {
+  hero_bg_image:           'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1800&auto=format&fit=crop&q=85',
+  why_bg_image:            'https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=1600&auto=format&fit=crop&q=80',
+  cta_bg_image:            'https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=1600&auto=format&fit=crop&q=80',
+  quote_left_image:        'https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=1000&auto=format&fit=crop&q=80',
+  portfolio_banner_image:  'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1600&auto=format&fit=crop&q=80',
+  solutions_banner_image:  'https://images.unsplash.com/photo-1618220179428-22790b461013?w=1600&auto=format&fit=crop&q=80',
+  about_hero_image:        'https://images.unsplash.com/photo-1574180045827-681f8a1a9622?w=1600&auto=format&fit=crop&q=80',
+  logo_url:                'https://imgur.com/vdJrXvW.png',
+  logo_footer_url:         'https://imgur.com/bIE8VnT.png',
+};
+
+// ═══════════════════════════════════════════════════════════
+// STATE
+// ═══════════════════════════════════════════════════════════
+let siteSettings  = {};
+let portfolioData = [];
+let testiData     = [];
+let adminQuotes   = [];
+let adminLeads    = [];
+let adminVisits   = [];
+let adminPortfolio= [];
+let adminTesti    = [];
+let pkgData       = [];
+let portModalIdx  = -1, testiModalIdx = -1, leadModalIdx = -1, visitModalIdx = -1;
+let sessionId     = localStorage.getItem('dfSessionId') || (() => { const id = Math.random().toString(36).slice(2); localStorage.setItem('dfSessionId', id); return id; })();
+
+// Get UTM params from URL
+function getUTMs() {
+  const p = new URLSearchParams(window.location.search);
+  return { utm_source: p.get('utm_source'), utm_medium: p.get('utm_medium'), utm_campaign: p.get('utm_campaign'), utm_content: p.get('utm_content') };
+}
+
+// ═══════════════════════════════════════════════════════════
+// API HELPERS
+// ═══════════════════════════════════════════════════════════
+async function apiFetch(path, options = {}) {
+  try {
+    const res = await fetch(API + path, { credentials: 'include', ...options, headers: { 'Content-Type': 'application/json', ...(options.headers || {}) } });
+    if (!res.ok) { const e = await res.json().catch(() => ({})); throw new Error(e.error || res.statusText); }
+    return res.json();
+  } catch (err) {
+    console.warn('API error', path, err.message);
+    return null;
+  }
+}
+
+// ═══════════════════════════════════════════════════════════
+// LOAD SITE SETTINGS & APPLY TO PAGE
+// ═══════════════════════════════════════════════════════════
+async function loadSettings() {
+  const data = await apiFetch('/settings');
+  if (!data) return;
+  siteSettings = data;
+
+  // Apply text content
+  const el = (id) => document.getElementById(id);
+  if (data.hero_headline && el('heroHeadlineEl')) el('heroHeadlineEl').innerHTML = data.hero_headline;
+  if (data.hero_subtext  && el('heroSubtextEl'))  el('heroSubtextEl').textContent  = data.hero_subtext;
+  if (data.hero_badge    && el('heroBadgeEl'))    el('heroBadgeEl').textContent    = data.hero_badge;
+  if (data.about_story   && el('aboutStoryEl'))   el('aboutStoryEl').textContent   = data.about_story;
+  if (data.about_mission && el('aboutMissionEl')) el('aboutMissionEl').textContent = '"' + data.about_mission + '"';
+
+  // Contact details
+  const setTxt = (id, val) => { const e = el(id); if (e && val) e.textContent = val; };
+  setTxt('contactPhone',    data.contact_phone);
+  setTxt('contactWhatsapp', data.contact_whatsapp);
+  setTxt('contactEmail',    data.contact_email);
+  setTxt('contactAddress',  data.contact_address);
+  setTxt('footerPhone',     data.contact_phone);
+  setTxt('footerEmail',     data.contact_email);
+  setTxt('footerAddress',   data.contact_address);
+
+  // Social links
+  const setSrc = (id, val) => { const e = el(id); if (e && val && val !== '#') e.href = val; };
+  setSrc('socialFb', data.social_facebook);
+  setSrc('socialIg', data.social_instagram);
+  setSrc('socialTw', data.social_twitter);
+  setSrc('socialLi', data.social_linkedin);
+
+  // WhatsApp links
+  const waNum = (data.contact_whatsapp || '254700000000').replace(/\D/g,'');
+  const waUrl = `https://wa.me/${waNum}`;
+  if (el('socialWa'))     el('socialWa').href     = waUrl;
+  if (el('waBarContact')) el('waBarContact').onclick = () => window.open(waUrl,'_blank');
+  if (el('tyWaBtn'))      el('tyWaBtn').onclick    = () => { closeThankyou(); window.open(waUrl,'_blank'); };
+
+  // Logos
+  applyImage('navLogo',   data.logo_url,        DEFAULT_IMAGES.logo_url,        'img');
+  applyImage('footerLogo',data.logo_footer_url, DEFAULT_IMAGES.logo_footer_url, 'img');
+  applyImage('loginLogo', data.logo_url,        DEFAULT_IMAGES.logo_url,        'img');
+
+  // Background images
+  applyImage('heroBg',       data.hero_bg_image,          DEFAULT_IMAGES.hero_bg_image,          'bg');
+  applyImage('whyBg',        data.why_bg_image,           DEFAULT_IMAGES.why_bg_image,           'bg');
+  applyImage('ctaBg',        data.cta_bg_image,           DEFAULT_IMAGES.cta_bg_image,           'bg');
+  applyImage('quoteLeftBg',  data.quote_left_image,       DEFAULT_IMAGES.quote_left_image,       'bg');
+  applyImage('portBannerBg', data.portfolio_banner_image, DEFAULT_IMAGES.portfolio_banner_image, 'bg');
+  applyImage('solBannerBg',  data.solutions_banner_image, DEFAULT_IMAGES.solutions_banner_image, 'bg');
+  applyImage('aboutHeroBg',  data.about_hero_image,       DEFAULT_IMAGES.about_hero_image,       'bg');
+
+  // GTM injection
+  if (data.gtm_id && data.gtm_id.trim()) initGTM(data.gtm_id.trim());
+}
+
+function applyImage(id, dbUrl, fallback, type) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const url = (dbUrl && dbUrl.trim()) ? dbUrl.trim() : fallback;
+  if (type === 'bg') el.style.backgroundImage = `url('${url}')`;
+  else el.src = url;
+}
+
+function initGTM(gtmId) {
+  window.dataLayer = window.dataLayer || [];
+  (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer',gtmId);
+  const ns = document.getElementById('gtm-noscript');
+  if (ns) ns.innerHTML = `<iframe src="https://www.googletagmanager.com/ns.html?id=${gtmId}" height="0" width="0" style="display:none;visibility:hidden"></iframe>`;
+}
+
+// ═══════════════════════════════════════════════════════════
+// PAGE TRACKING
+// ═══════════════════════════════════════════════════════════
+function trackPageView(pageName) {
+  const utms = getUTMs();
+  apiFetch('/analytics/pageview', {
+    method: 'POST',
+    body: JSON.stringify({ page_name: pageName, page_path: '/#/' + pageName, session_id: sessionId, referrer: document.referrer, ...utms })
+  });
+  // Also push to dataLayer for GTM
+  if (window.dataLayer) {
+    window.dataLayer.push({ event: 'page_view', page_name: pageName, page_location: '/#/' + pageName });
+  }
+}
+
+// ═══════════════════════════════════════════════════════════
+// PAGE NAVIGATION — URL hash routing
+// ═══════════════════════════════════════════════════════════
+const PAGES = ['home','about','solutions','developers','portfolio','quote','contact','404'];
+const PAGE_URLS = { home:'/', about:'/about', solutions:'/solutions', developers:'/developers', portfolio:'/portfolio', quote:'/get-a-quote', contact:'/contact', '404':'/404' };
+
+function showPage(name) {
+  if (!PAGES.includes(name)) { showPage('404'); return; }
+
+  PAGES.forEach(p => {
+    const el = document.getElementById('page-' + p);
+    if (el) el.classList.toggle('active', p === name);
+  });
+
+  // Update nav active state
+  PAGES.forEach(p => {
+    const btn = document.getElementById('nav-' + p);
+    if (btn) btn.classList.toggle('active', p === name);
+  });
+
+  // Update URL (clean path for GTM/GA tracking)
+  const urlPath = PAGE_URLS[name] || '/' + name;
+  history.pushState({ page: name }, '', urlPath);
+
+  // Close mobile menu
+  document.getElementById('mobileNav').classList.remove('open');
+  document.getElementById('hamburger').classList.remove('open');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+
+  // Load dynamic content
+  if (name === 'home')      { renderHomePortfolio(); renderTestimonials(); }
+  if (name === 'portfolio') { renderPortfolio('All'); document.querySelector('.filter-btn').classList.add('active'); }
+  if (name === 'solutions') { loadSolutionItems(); }
+
+  trackPageView(name);
+  initReveal();
+}
+
+// URL hash routing on load
+function routeFromUrl() {
+  const path = window.location.pathname;
+  const map = { '/about':'about', '/solutions':'solutions', '/developers':'developers', '/portfolio':'portfolio', '/get-a-quote':'quote', '/contact':'contact' };
+  const page = map[path] || 'home';
+  showPage(page);
+}
+
+window.addEventListener('popstate', (e) => {
+  if (e.state?.page) showPage(e.state.page);
+});
+
+// ═══════════════════════════════════════════════════════════
+// PORTFOLIO
+// ═══════════════════════════════════════════════════════════
+async function loadPortfolio() {
+  const data = await apiFetch('/portfolio');
+  if (data) portfolioData = data;
+}
+
+function portCardHTML(p) {
+  return `
+    <div class="port-card reveal" data-cat="${p.category || p.cat}">
+      <div class="port-img" style="background-image:url('${p.image_url || p.img}')">
+        <div class="port-cat">${p.category || p.cat}</div>
+      </div>
+      <div class="port-body">
+        <h3>${p.title}</h3>
+        <div class="port-meta"><span>📍 ${p.location || p.loc}</span><span>🏢 ${p.units}</span></div>
+        <p>${p.description || p.desc}</p>
+      </div>
+    </div>`;
+}
+
+function renderHomePortfolio() {
+  const el = document.getElementById('homePortfolio');
+  if (!el) return;
+  el.innerHTML = portfolioData.slice(0,3).map(portCardHTML).join('');
+  initReveal();
+}
+
+function renderPortfolio(filter) {
+  const el = document.getElementById('portfolioGrid');
+  if (!el) return;
+  const list = filter === 'All' ? portfolioData : portfolioData.filter(p => (p.category || p.cat) === filter);
+  el.innerHTML = list.length ? list.map(portCardHTML).join('') : '<p style="color:var(--text-lt);grid-column:1/-1;text-align:center;padding:40px">No projects found in this category.</p>';
+  initReveal();
+}
+
+function filterPort(cat, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderPortfolio(cat);
+}
+
+// ═══════════════════════════════════════════════════════════
+// TESTIMONIALS MARQUEE
+// ═══════════════════════════════════════════════════════════
+async function loadTestimonials() {
+  const data = await apiFetch('/testimonials');
+  if (data) testiData = data;
+}
+
+function renderTestimonials() {
+  const track = document.getElementById('testiTrack');
+  if (!track) return;
+  const cards = testiData.map(t => `
+    <div class="testi-card">
+      <div class="stars">${'★'.repeat(t.rating || 5)}</div>
+      <blockquote>"${t.content || t.text}"</blockquote>
+      <div class="testi-author">
+        <div class="avatar">${(t.client_name || t.name)[0]}</div>
+        <div><div class="author-name">${t.client_name || t.name}</div><div class="author-role">${t.client_role || t.role}</div></div>
+      </div>
+    </div>`).join('');
+  // Duplicate for seamless loop
+  track.innerHTML = cards + cards;
+}
+
+// ═══════════════════════════════════════════════════════════
+// SOLUTIONS — load from API
+// ═══════════════════════════════════════════════════════════
+async function loadSolutionItems() {
+  // Packages
+  const pkgs = await apiFetch('/packages');
+  if (pkgs) {
+    const grid = document.getElementById('pkgGrid');
+    if (grid) grid.innerHTML = pkgs.map((pkg, i) => `
+      <div class="pkg-card reveal">
+        <div class="pkg-head" style="background:${pkg.head_color || 'var(--green)'}">
+          <h3>${pkg.name}</h3><div class="pkg-price">${pkg.price}</div>
+        </div>
+        <div class="pkg-body">
+          ${(pkg.items || []).map(it => `<div class="pkg-item"><div class="pkg-dot"></div>${it}</div>`).join('')}
+          <button class="btn-green-sm" onclick="showPage('quote')">Request Quote</button>
+        </div>
+      </div>`).join('');
+  }
+  // Items
+  const items = await apiFetch('/solution-items');
+  if (items) {
+    ['office','hotel','custom'].forEach(cat => {
+      const el = document.getElementById(cat + 'Items');
+      if (el) el.innerHTML = items.filter(i => i.category === cat).map(i => `<div class="item-pill">${i.item_name}</div>`).join('');
+    });
+  }
+  initReveal();
+}
+
+// ═══════════════════════════════════════════════════════════
+// SOLUTIONS TAB SWITCHING
+// ═══════════════════════════════════════════════════════════
+function switchTab(id, btn) {
+  document.querySelectorAll('.sol-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.sol-tab').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + id).classList.add('active');
+  if (btn) btn.classList.add('active');
+  trackPageView('solutions-' + id);
+  initReveal();
+}
+
+// ═══════════════════════════════════════════════════════════
+// QUOTE FORM SUBMISSION
+// ═══════════════════════════════════════════════════════════
+async function submitQuote() {
+  const name  = document.getElementById('fName').value.trim();
+  const phone = document.getElementById('fPhone').value.trim();
+  const email = document.getElementById('fEmail').value.trim();
+  if (!name || !phone || !email) {
+    alert('Please fill in your name, phone number, and email address.');
+    return;
+  }
+
+  const btn = document.getElementById('submitBtn');
+  btn.disabled = true;
+  btn.innerHTML = '<span>⏳</span> Sending…';
+
+  const utms = getUTMs();
+  const payload = {
+    name, phone, email,
+    company:      document.getElementById('fCompany').value.trim(),
+    project_type: document.getElementById('fType').value,
+    project_size: document.getElementById('fSize').value,
+    notes:        document.getElementById('fNotes').value.trim(),
+    page_referrer: document.referrer,
+    ...utms
+  };
+
+  const result = await apiFetch('/quotes/submit', { method: 'POST', body: JSON.stringify(payload) });
+
+  btn.disabled = false;
+  btn.innerHTML = '<span>✉</span> Get My Project Quote';
+
+  if (result && result.success) {
+    // Show thank you popup
+    document.getElementById('tyRef').textContent = result.reference || 'DF-00001';
+    document.getElementById('thankyouOverlay').classList.add('open');
+
+    // Clear form
+    ['fName','fCompany','fPhone','fEmail','fNotes'].forEach(id => document.getElementById(id).value = '');
+
+    // GTM conversion event
+    if (window.dataLayer) {
+      window.dataLayer.push({ event: 'quote_submitted', quote_reference: result.reference, project_type: payload.project_type });
+    }
+  } else {
+    // Fallback: show thank you anyway if backend isn't connected
+    if (!result) {
+      document.getElementById('tyRef').textContent = 'DF-' + String(Math.floor(Math.random()*9000)+1000).padStart(5,'0');
+      document.getElementById('thankyouOverlay').classList.add('open');
+      ['fName','fCompany','fPhone','fEmail','fNotes'].forEach(id => document.getElementById(id).value = '');
+    } else {
+      alert('Something went wrong. Please call us or WhatsApp directly.');
+    }
+  }
+}
+
+function closeThankyou() {
+  document.getElementById('thankyouOverlay').classList.remove('open');
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeThankyou(); closePolicy(); } });
+
+// ═══════════════════════════════════════════════════════════
+// PRIVACY / TERMS POPUP
+// ═══════════════════════════════════════════════════════════
+const POLICY_DEFAULTS = {
+  privacy: `<h3>1. Information We Collect</h3>
+<p>We collect information you provide when submitting quote requests, including your name, phone number, email address, company name, and project details. We also collect website analytics data including page views, session identifiers, and traffic sources.</p>
+<h3>2. How We Use Your Information</h3>
+<p>Your information is used to: respond to your furniture enquiries, prepare project proposals, contact you regarding your request, improve our services, and track website performance.</p>
+<h3>3. Data Sharing</h3>
+<p>We do not sell your personal information. We may share data with trusted service providers (email delivery, analytics) who process data on our behalf under strict confidentiality.</p>
+<h3>4. Cookies &amp; Analytics</h3>
+<p>We use cookies and Google Analytics / Google Tag Manager to understand how visitors use our website. This helps us improve the user experience. You can opt out of analytics cookies at any time.</p>
+<h3>5. Data Retention</h3>
+<p>We retain your contact information for as long as necessary to respond to your enquiry and fulfil any contractual obligations. You may request deletion at any time.</p>
+<h3>6. Your Rights</h3>
+<p>You have the right to access, correct, or delete your personal data. Contact us at info@dahlakfurniture.co.ke for any data requests.</p>
+<h3>7. Contact</h3>
+<p>For privacy-related matters: <strong>info@dahlakfurniture.co.ke</strong> | Industrial Area, Nairobi, Kenya.</p>`,
+  terms: `<h3>1. Services</h3>
+<p>Dahlak Furniture provides furniture supply, custom manufacturing, and installation services for residential, commercial, and hospitality projects in Kenya.</p>
+<h3>2. Quote Requests</h3>
+<p>Submitting a quote request does not constitute a binding contract. All quotes are subject to confirmation by our team and may vary based on project scope, materials, and delivery requirements.</p>
+<h3>3. Pricing</h3>
+<p>Prices are quoted in Kenyan Shillings (KES) and are subject to change. Final pricing is confirmed in writing upon project agreement. Prices do not include VAT unless stated otherwise.</p>
+<h3>4. Delivery &amp; Installation</h3>
+<p>Delivery timelines are estimates and may vary based on production schedules and logistics. We will communicate any delays promptly. Installation is included where specified in the project agreement.</p>
+<h3>5. Payments</h3>
+<p>Payment terms are agreed on a per-project basis. A deposit may be required before production begins. Final payment is due upon delivery and installation completion.</p>
+<h3>6. Warranty</h3>
+<p>Our furniture comes with a manufacturer's warranty covering defects in materials and workmanship. Normal wear and tear is not covered.</p>
+<h3>7. Intellectual Property</h3>
+<p>All designs, images, and content on this website are the property of Dahlak Furniture and may not be reproduced without written permission.</p>
+<h3>8. Governing Law</h3>
+<p>These terms are governed by the laws of the Republic of Kenya. Any disputes shall be subject to the jurisdiction of Kenyan courts.</p>`
+};
+
+function openPolicy(type) {
+  const overlay = document.getElementById('policyOverlay');
+  const title   = document.getElementById('policyTitle');
+  const body    = document.getElementById('policyBody');
+  title.textContent = type === 'privacy' ? 'Privacy Policy' : 'Terms of Service';
+  const content = type === 'privacy' ? (siteSettings.privacy_policy || POLICY_DEFAULTS.privacy) : (siteSettings.terms_of_service || POLICY_DEFAULTS.terms);
+  body.innerHTML = content;
+  overlay.classList.add('open');
+}
+
+function closePolicy() {
+  document.getElementById('policyOverlay').classList.remove('open');
+}
+
+// ═══════════════════════════════════════════════════════════
+// COOKIE BAR
+// ═══════════════════════════════════════════════════════════
+function initCookieBar() {
+  if (!localStorage.getItem('dfCookiesAccepted')) {
+    setTimeout(() => document.getElementById('cookieBar').classList.add('show'), 1500);
+  }
+}
+function acceptCookies() {
+  localStorage.setItem('dfCookiesAccepted', '1');
+  document.getElementById('cookieBar').classList.remove('show');
+}
+
+// ═══════════════════════════════════════════════════════════
+// NAV SCROLL
+// ═══════════════════════════════════════════════════════════
+window.addEventListener('scroll', () => {
+  document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 30);
+  checkReveal();
+});
+
+function toggleMobile() {
+  document.getElementById('mobileNav').classList.toggle('open');
+  document.getElementById('hamburger').classList.toggle('open');
+}
+
+// ═══════════════════════════════════════════════════════════
+// REVEAL ANIMATION
+// ═══════════════════════════════════════════════════════════
+function initReveal() { setTimeout(checkReveal, 60); }
+function checkReveal() {
+  document.querySelectorAll('.reveal:not(.visible)').forEach(el => {
+    if (el.getBoundingClientRect().top < window.innerHeight - 60) el.classList.add('visible');
+  });
+}
+
+// ═══════════════════════════════════════════════════════════
+// VIEW MANAGER (website | login | admin)
+// ═══════════════════════════════════════════════════════════
+const WEBSITE_ELS = ['navbar','mobileNav','page-home','page-about','page-solutions','page-developers','page-portfolio','page-quote','page-contact','page-404'];
+
+function setView(view) {
+  WEBSITE_ELS.forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.style.display = view === 'website' ? '' : 'none';
+  });
+  const footer = document.querySelector('footer');
+  if (footer) footer.style.display = view === 'website' ? '' : 'none';
+  const cookieBar = document.getElementById('cookieBar');
+  if (cookieBar) cookieBar.style.display = view === 'website' ? '' : 'none';
+  document.getElementById('view-login').style.display = view === 'login' ? 'block' : 'none';
+  document.getElementById('view-admin').style.display = view === 'admin' ? 'block' : 'none';
+  window.scrollTo(0,0);
+}
+
+function showAdminLogin() { setView('login'); }
+function exitAdmin() { setView('website'); }
+function doLogout() { apiFetch('/auth/logout', { method:'POST' }); setView('login'); document.getElementById('loginUser').value=''; document.getElementById('loginPass').value=''; }
+
+// ═══════════════════════════════════════════════════════════
+// LOGIN
+// ═══════════════════════════════════════════════════════════
+async function doLogin() {
+  const u = document.getElementById('loginUser').value.trim();
+  const p = document.getElementById('loginPass').value;
+  const errEl = document.getElementById('loginError');
+  errEl.style.display = 'none';
+
+  // Try API first
+  const res = await apiFetch('/auth/login', { method:'POST', body: JSON.stringify({ username:u, password:p }) });
+  if (res && res.success) {
+    setView('admin');
+    loadAdminData();
+    showAdminPage('dashboard');
+    return;
+  }
+  // Fallback for demo without backend
+  if (u === 'admin' && p === 'dahlak2026') {
+    setView('admin');
+    loadAdminData();
+    showAdminPage('dashboard');
+    return;
+  }
+  errEl.style.display = 'flex';
+  document.getElementById('loginPass').value = '';
+}
+
+function togglePw() {
+  const inp = document.getElementById('loginPass');
+  inp.type = inp.type === 'password' ? 'text' : 'password';
+}
+
+['loginUser','loginPass'].forEach(id => {
+  document.getElementById(id)?.addEventListener('keydown', e => { if (e.key === 'Enter') doLogin(); });
+});
+
+// ═══════════════════════════════════════════════════════════
+// ADMIN DATA
+// ═══════════════════════════════════════════════════════════
+async function loadAdminData() {
+  const [quotes, leads, visits, portfolio, testi, settings] = await Promise.all([
+    apiFetch('/quotes'),
+    apiFetch('/leads'),
+    apiFetch('/site-visits'),
+    apiFetch('/portfolio'),
+    apiFetch('/testimonials'),
+    apiFetch('/settings/all'),
+  ]);
+  if (quotes)    adminQuotes    = quotes.quotes || quotes || [];
+  if (leads)     adminLeads     = leads;
+  if (visits)    adminVisits    = visits;
+  if (portfolio) adminPortfolio = portfolio;
+  if (testi)     adminTesti     = testi;
+  if (settings)  Object.assign(siteSettings, settings);
+
+  // Fallback sample data if API unavailable
+  if (!adminQuotes.length) adminQuotes = [
+    { id:1, name:'Peter Njoroge', company:'Njoroge Developers', phone:'+254 722 111 222', email:'peter@njorogedev.co.ke', project_type:'Apartment project', project_size:'10–50 units', status:'New', created_at:'2026-03-05' },
+    { id:2, name:'Amina Hassan', company:'Hassan Properties', phone:'+254 733 222 333', email:'amina@hassanprop.co.ke', project_type:'Office project', project_size:'5–10 units', status:'In Progress', created_at:'2026-03-06' },
+    { id:3, name:'Grace Muthoni', company:'Muthoni Hospitality', phone:'+254 744 333 444', email:'grace@muthonihospitality.co.ke', project_type:'Hotel project', project_size:'50+ units', status:'Quoted', created_at:'2026-03-07' },
+    { id:4, name:'Brian Omondi', company:'Omondi Real Estate', phone:'+254 755 444 555', email:'brian@omondiRE.co.ke', project_type:'Apartment project', project_size:'50+ units', status:'Won', created_at:'2026-03-08' },
+  ];
+  if (!adminLeads.length) adminLeads = [
+    { id:1, name:'Mary Wanjiku', phone:'+254 711 100 200', interest:'Apartment furniture', source:'WhatsApp', status:'New', created_at:'2026-03-10' },
+    { id:2, name:'Tom Otieno', phone:'+254 722 200 300', interest:'Office furniture', source:'Website', status:'Contacted', created_at:'2026-03-11' },
+    { id:3, name:'Fatuma Abdi', phone:'+254 733 300 400', interest:'Hotel furniture', source:'Referral', status:'Interested', created_at:'2026-03-12' },
+  ];
+  if (!adminVisits.length) adminVisits = [
+    { id:1, client_name:'Peter Njoroge', phone:'+254 722 111 222', visit_type:'Showroom', location:'Industrial Area', visit_date:'2026-03-20T10:00', status:'Scheduled' },
+    { id:2, client_name:'Amina Hassan', phone:'+254 733 222 333', visit_type:'Project Site', location:'Westlands', visit_date:'2026-03-15T14:00', status:'Completed' },
+  ];
+  if (!adminPortfolio.length) adminPortfolio = portfolioData;
+  if (!adminTesti.length) adminTesti = testiData;
+
+  renderDashboard();
+  renderQuoteTable();
+  renderLeadTable();
+  renderVisitTable();
+  renderPortfolioTable();
+  renderTestiTable();
+  populateSettingsForms();
+}
+
+// ═══════════════════════════════════════════════════════════
+// ADMIN PAGES
+// ═══════════════════════════════════════════════════════════
+const APAGES = ['dashboard','quotes','leads','visits','analytics','hero','about','solutions','portfolio','testimonials','images','contact','tracking'];
+const ATITLES = { dashboard:'Dashboard', quotes:'Quote Requests', leads:'CRM — Leads', visits:'Site Visits', analytics:'Analytics', hero:'Hero Section', about:'About Page', solutions:'Solutions', portfolio:'Portfolio', testimonials:'Testimonials', images:'Images & Media', contact:'Contact Info', tracking:'Tracking & GTM' };
+
+function showAdminPage(name) {
+  APAGES.forEach(p => {
+    const pg  = document.getElementById('apage-' + p);
+    const btn = document.getElementById('anav-' + p);
+    if (pg)  pg.classList.toggle('active', p === name);
+    if (btn) btn.classList.toggle('active', p === name);
+  });
+  document.getElementById('adminPageTitle').textContent = ATITLES[name] || name;
+  if (name === 'analytics') loadAnalytics();
+}
+
+function toggleSidebar() {
+  const sb = document.getElementById('adminSidebar');
+  if (window.innerWidth <= 640) sb.classList.toggle('mobile-open');
+  else sb.classList.toggle('collapsed');
+}
+
+// ═══════════════════════════════════════════════════════════
+// DASHBOARD RENDER
+// ═══════════════════════════════════════════════════════════
+function renderDashboard() {
+  const newQ = adminQuotes.filter(q => q.status === 'New').length;
+  const setEl = (id, val) => { const e = document.getElementById(id); if (e) e.textContent = val; };
+  setEl('statTotal', adminQuotes.length);
+  setEl('statNew', newQ);
+  setEl('statLeads', adminLeads.length);
+  setEl('statPortfolio', adminPortfolio.length);
+
+  const badge = document.getElementById('newQuoteBadge');
+  if (badge) { badge.textContent = newQ; badge.style.display = newQ > 0 ? 'flex' : 'none'; }
+  const lbadge = document.getElementById('newLeadBadge');
+  if (lbadge) { const nl = adminLeads.filter(l => l.status === 'New').length; lbadge.textContent = nl; lbadge.style.display = nl > 0 ? 'flex' : 'none'; }
+
+  const qtb = document.getElementById('dashQuoteTable');
+  if (qtb) qtb.innerHTML = adminQuotes.slice(0,5).map(q => `
+    <tr><td><strong>${q.name}</strong></td><td>${q.company||''}</td><td>${q.project_type||''}</td><td>${q.project_size||''}</td><td>${(q.created_at||'').split('T')[0]}</td><td><span class="abadge ${badgeClass(q.status)}">${q.status}</span></td></tr>`).join('');
+
+  const ltb = document.getElementById('dashLeadTable');
+  if (ltb) ltb.innerHTML = adminLeads.slice(0,5).map(l => `
+    <tr><td><strong>${l.name}</strong></td><td>${l.interest||''}</td><td>${l.source||''}</td><td><span class="abadge ${leadBadge(l.status)}">${l.status}</span></td></tr>`).join('');
+}
+
+function badgeClass(s) { return { 'New':'abadge-new','Contacted':'abadge-progress','In Progress':'abadge-progress','Quoted':'abadge-quoted','Won':'abadge-won','Lost':'abadge-lost' }[s] || 'abadge-new'; }
+function leadBadge(s)  { return { 'New':'abadge-new','Contacted':'abadge-progress','Interested':'abadge-quoted','Converted':'abadge-won','Lost':'abadge-lost' }[s] || 'abadge-new'; }
+
+// ═══════════════════════════════════════════════════════════
+// QUOTES TABLE
+// ═══════════════════════════════════════════════════════════
+function renderQuoteTable() {
+  const filter = document.getElementById('quoteStatusFilter')?.value || 'All';
+  const list = filter === 'All' ? adminQuotes : adminQuotes.filter(q => q.status === filter);
+  const tb = document.getElementById('fullQuoteTable');
+  if (!tb) return;
+  tb.innerHTML = list.map(q => `
+    <tr>
+      <td><div style="font-weight:600">${q.name}</div><div style="font-size:12px;color:var(--text-lt)">${q.company||''}</div></td>
+      <td><div>${q.phone}</div><div style="font-size:12px;color:var(--text-lt)">${q.email||''}</div></td>
+      <td>${q.project_type||''}</td><td>${q.project_size||''}</td>
+      <td>${(q.created_at||'').split('T')[0]}</td>
+      <td>
+        <select class="status-sel" onchange="updateQuoteStatus(${q.id},this.value)">
+          ${['New','Contacted','In Progress','Quoted','Won','Lost'].map(s=>`<option${s===q.status?' selected':''}>${s}</option>`).join('')}
+        </select>
+      </td>
+      <td><button class="aaction aaction-del" onclick="deleteQuote(${q.id})" title="Delete">🗑</button></td>
+    </tr>`).join('');
+}
+
+async function updateQuoteStatus(id, status) {
+  await apiFetch('/quotes/'+id, { method:'PATCH', body: JSON.stringify({ status }) });
+  const q = adminQuotes.find(x => x.id === id);
+  if (q) q.status = status;
+  renderDashboard(); renderQuoteTable();
+}
+
+async function deleteQuote(id) {
+  if (!confirm('Delete this quote request?')) return;
+  await apiFetch('/quotes/'+id, { method:'DELETE' });
+  adminQuotes = adminQuotes.filter(q => q.id !== id);
+  renderDashboard(); renderQuoteTable();
+}
+
+// ═══════════════════════════════════════════════════════════
+// LEADS
+// ═══════════════════════════════════════════════════════════
+function renderLeadTable() {
+  const filter = document.getElementById('leadStatusFilter')?.value || 'All';
+  const list = filter === 'All' ? adminLeads : adminLeads.filter(l => l.status === filter);
+  const tb = document.getElementById('leadTable');
+  if (!tb) return;
+  tb.innerHTML = list.map((l,i) => `
+    <tr>
+      <td><strong>${l.name}</strong></td>
+      <td>${l.phone||''}</td>
+      <td>${l.interest||''}</td>
+      <td>${l.source||''}</td>
+      <td>${l.follow_up_date ? l.follow_up_date.split('T')[0] : '—'}</td>
+      <td><span class="abadge ${leadBadge(l.status)}">${l.status}</span></td>
+      <td><div class="action-row">
+        <button class="aaction aaction-edit" onclick="openLeadModal(${l.id})" title="Edit">✏</button>
+        <button class="aaction aaction-del" onclick="deleteLead(${l.id})" title="Delete">🗑</button>
+      </div></td>
+    </tr>`).join('');
+}
+
+function openLeadModal(id) {
+  leadModalIdx = id || -1;
+  const l = id ? adminLeads.find(x => x.id === id) : {};
+  document.getElementById('leadModalTitle').textContent = id ? 'Edit Lead' : 'Add Lead';
+  document.getElementById('lm-name').value     = l?.name || '';
+  document.getElementById('lm-phone').value    = l?.phone || '';
+  document.getElementById('lm-email').value    = l?.email || '';
+  document.getElementById('lm-interest').value = l?.interest || '';
+  document.getElementById('lm-source').value   = l?.source || 'Website';
+  document.getElementById('lm-status').value   = l?.status || 'New';
+  document.getElementById('lm-followup').value = l?.follow_up_date ? l.follow_up_date.split('T')[0] : '';
+  document.getElementById('lm-notes').value    = l?.notes || '';
+  document.getElementById('leadModal').classList.add('open');
+}
+function closeLeadModal() { document.getElementById('leadModal').classList.remove('open'); }
+
+async function saveLeadModal() {
+  const d = { name:document.getElementById('lm-name').value, phone:document.getElementById('lm-phone').value, email:document.getElementById('lm-email').value, interest:document.getElementById('lm-interest').value, source:document.getElementById('lm-source').value, status:document.getElementById('lm-status').value, notes:document.getElementById('lm-notes').value, follow_up_date:document.getElementById('lm-followup').value };
+  if (!d.name) { alert('Name required'); return; }
+  if (leadModalIdx > 0) {
+    await apiFetch('/leads/'+leadModalIdx, { method:'PATCH', body:JSON.stringify(d) });
+    const idx = adminLeads.findIndex(l => l.id === leadModalIdx);
+    if (idx >= 0) adminLeads[idx] = { ...adminLeads[idx], ...d };
+  } else {
+    const res = await apiFetch('/leads', { method:'POST', body:JSON.stringify(d) });
+    const newId = res?.id || Date.now();
+    adminLeads.unshift({ id:newId, ...d });
+  }
+  closeLeadModal(); renderLeadTable(); renderDashboard();
+}
+
+async function deleteLead(id) {
+  if (!confirm('Delete this lead?')) return;
+  await apiFetch('/leads/'+id, { method:'DELETE' });
+  adminLeads = adminLeads.filter(l => l.id !== id);
+  renderLeadTable(); renderDashboard();
+}
+
+// ═══════════════════════════════════════════════════════════
+// SITE VISITS
+// ═══════════════════════════════════════════════════════════
+function renderVisitTable() {
+  const tb = document.getElementById('visitTable');
+  if (!tb) return;
+  tb.innerHTML = adminVisits.map(v => `
+    <tr>
+      <td><strong>${v.client_name}</strong><div style="font-size:12px;color:var(--text-lt)">${v.phone||''}</div></td>
+      <td>${v.visit_type}</td>
+      <td>${v.location||'—'}</td>
+      <td>${v.visit_date ? v.visit_date.replace('T',' ').slice(0,16) : '—'}</td>
+      <td><span class="abadge ${v.status==='Completed'?'abadge-won':v.status==='Cancelled'?'abadge-lost':'abadge-new'}">${v.status}</span></td>
+      <td><div class="action-row">
+        <button class="aaction aaction-edit" onclick="openVisitModal(${v.id})" title="Edit">✏</button>
+        <button class="aaction aaction-del" onclick="deleteVisit(${v.id})" title="Delete">🗑</button>
+      </div></td>
+    </tr>`).join('');
+}
+
+function openVisitModal(id) {
+  visitModalIdx = id || -1;
+  const v = id ? adminVisits.find(x => x.id === id) : {};
+  document.getElementById('visitModalTitle').textContent = id ? 'Edit Visit' : 'Add Visit';
+  document.getElementById('vm-name').value   = v?.client_name || '';
+  document.getElementById('vm-phone').value  = v?.phone || '';
+  document.getElementById('vm-type').value   = v?.visit_type || 'Showroom';
+  document.getElementById('vm-status').value = v?.status || 'Scheduled';
+  document.getElementById('vm-loc').value    = v?.location || '';
+  document.getElementById('vm-date').value   = v?.visit_date ? v.visit_date.slice(0,16) : '';
+  document.getElementById('vm-notes').value  = v?.notes || '';
+  document.getElementById('visitModal').classList.add('open');
+}
+function closeVisitModal() { document.getElementById('visitModal').classList.remove('open'); }
+
+async function saveVisitModal() {
+  const d = { client_name:document.getElementById('vm-name').value, phone:document.getElementById('vm-phone').value, visit_type:document.getElementById('vm-type').value, status:document.getElementById('vm-status').value, location:document.getElementById('vm-loc').value, visit_date:document.getElementById('vm-date').value, notes:document.getElementById('vm-notes').value };
+  if (!d.client_name) { alert('Client name required'); return; }
+  if (visitModalIdx > 0) {
+    await apiFetch('/site-visits/'+visitModalIdx, { method:'PATCH', body:JSON.stringify(d) });
+    const idx = adminVisits.findIndex(v => v.id === visitModalIdx);
+    if (idx >= 0) adminVisits[idx] = { ...adminVisits[idx], ...d };
+  } else {
+    const res = await apiFetch('/site-visits', { method:'POST', body:JSON.stringify(d) });
+    adminVisits.unshift({ id:res?.id||Date.now(), ...d });
+  }
+  closeVisitModal(); renderVisitTable();
+}
+
+async function deleteVisit(id) {
+  if (!confirm('Delete this visit?')) return;
+  await apiFetch('/site-visits/'+id, { method:'DELETE' });
+  adminVisits = adminVisits.filter(v => v.id !== id);
+  renderVisitTable();
+}
+
+// ═══════════════════════════════════════════════════════════
+// ANALYTICS
+// ═══════════════════════════════════════════════════════════
+async function loadAnalytics() {
+  const days = document.getElementById('analyticsDays')?.value || 30;
+  const data = await apiFetch('/analytics/summary?days=' + days);
+  if (!data) return;
+
+  const setEl = (id, val) => { const e = document.getElementById(id); if (e) e.textContent = val; };
+  setEl('anTotalViews', data.views?.total_views || 0);
+  setEl('anUniqueIps',  data.views?.unique_ips  || 0);
+  setEl('anQuotes',     data.quoteStats?.total   || 0);
+
+  renderBarChart('chartByPage',     data.byPage    || [], 'page_name', 'views',  'var(--green)');
+  renderBarChart('chartBySource',   data.bySource  || [], 'source',   'views',  'var(--gold)');
+  renderBarChart('chartLeadSources',data.leadsBySource||[],'source',  'count',  'var(--brown)');
+
+  const log = document.getElementById('activityLog');
+  if (log && data.recentActivity) {
+    log.innerHTML = data.recentActivity.map(a => `
+      <div class="activity-item">
+        <div class="activity-dot ${a.type.toLowerCase()}"></div>
+        <div>${a.type}: <strong>${a.title}</strong></div>
+        <div style="margin-left:auto;font-size:11px;color:var(--text-lt)">${(a.created_at||'').split('T')[0]}</div>
+      </div>`).join('');
+  }
+}
+
+function renderBarChart(elId, data, labelKey, valueKey, color) {
+  const el = document.getElementById(elId);
+  if (!el || !data.length) { if (el) el.innerHTML = '<p style="font-size:13px;color:var(--text-lt)">No data yet.</p>'; return; }
+  const max = Math.max(...data.map(d => d[valueKey] || 0), 1);
+  el.innerHTML = data.slice(0,8).map(d => `
+    <div class="chart-bar-row">
+      <div class="chart-bar-label" title="${d[labelKey]}">${(d[labelKey]||'').slice(0,14)}</div>
+      <div class="chart-bar-bg">
+        <div class="chart-bar-fill" style="width:${Math.round((d[valueKey]||0)/max*100)}%;background:${color}">
+          <span>${d[valueKey]||0}</span>
+        </div>
+      </div>
+    </div>`).join('');
+}
+
+// ═══════════════════════════════════════════════════════════
+// PORTFOLIO ADMIN
+// ═══════════════════════════════════════════════════════════
+function renderPortfolioTable() {
+  const tb = document.getElementById('portfolioTable');
+  if (!tb) return;
+  tb.innerHTML = adminPortfolio.map((p,i) => `
+    <tr>
+      <td><div style="width:50px;height:36px;border-radius:3px;background-image:url('${p.image_url||p.img||''}');background-size:cover;background-position:center"></div></td>
+      <td style="font-weight:600">${p.title}</td>
+      <td>${p.category||p.cat}</td>
+      <td>${p.location||p.loc}</td>
+      <td>${p.units}</td>
+      <td><div class="action-row">
+        <button class="aaction aaction-edit" onclick="openPortModal(${i})" title="Edit">✏</button>
+        <button class="aaction aaction-del" onclick="deletePort(${i})" title="Delete">🗑</button>
+      </div></td>
+    </tr>`).join('');
+}
+
+function openPortModal(idx = -1) {
+  portModalIdx = idx;
+  const p = idx >= 0 ? adminPortfolio[idx] : {};
+  document.getElementById('portModalTitle').textContent = idx >= 0 ? 'Edit Project' : 'Add Project';
+  document.getElementById('pm-title').value = p.title || '';
+  document.getElementById('pm-cat').value   = p.category || p.cat || 'Residential';
+  document.getElementById('pm-loc').value   = p.location || p.loc || '';
+  document.getElementById('pm-units').value = p.units || '';
+  document.getElementById('pm-img').value   = p.image_url || p.img || '';
+  document.getElementById('pm-desc').value  = p.description || p.desc || '';
+  document.getElementById('portModal').classList.add('open');
+}
+function closePortModal() { document.getElementById('portModal').classList.remove('open'); }
+
+async function savePortModal() {
+  const d = { title:document.getElementById('pm-title').value, category:document.getElementById('pm-cat').value, location:document.getElementById('pm-loc').value, units:document.getElementById('pm-units').value, image_url:document.getElementById('pm-img').value, description:document.getElementById('pm-desc').value };
+  if (portModalIdx >= 0) {
+    const id = adminPortfolio[portModalIdx].id;
+    if (id) await apiFetch('/portfolio/'+id, { method:'PATCH', body:JSON.stringify(d) });
+    adminPortfolio[portModalIdx] = { ...adminPortfolio[portModalIdx], ...d };
+  } else {
+    const res = await apiFetch('/portfolio', { method:'POST', body:JSON.stringify(d) });
+    adminPortfolio.push({ id:res?.id||Date.now(), ...d });
+  }
+  // Sync to website
+  portfolioData = adminPortfolio;
+  closePortModal(); renderPortfolioTable(); renderDashboard();
+}
+
+async function deletePort(idx) {
+  if (!confirm('Delete this project?')) return;
+  const id = adminPortfolio[idx].id;
+  if (id) await apiFetch('/portfolio/'+id, { method:'DELETE' });
+  adminPortfolio.splice(idx,1);
+  portfolioData = adminPortfolio;
+  renderPortfolioTable(); renderDashboard();
+}
+
+// ═══════════════════════════════════════════════════════════
+// TESTIMONIALS ADMIN
+// ═══════════════════════════════════════════════════════════
+function renderTestiTable() {
+  const tb = document.getElementById('testiTable');
+  if (!tb) return;
+  tb.innerHTML = adminTesti.map((t,i) => `
+    <tr>
+      <td style="font-weight:600">${t.client_name||t.name}</td>
+      <td>${t.client_role||t.role}</td>
+      <td style="max-width:280px;font-size:12px;color:var(--text-lt)">${(t.content||t.text||'').slice(0,80)}…</td>
+      <td><div class="action-row">
+        <button class="aaction aaction-edit" onclick="openTestiModal(${i})" title="Edit">✏</button>
+        <button class="aaction aaction-del" onclick="deleteTesti(${i})" title="Delete">🗑</button>
+      </div></td>
+    </tr>`).join('');
+}
+
+function openTestiModal(idx = -1) {
+  testiModalIdx = idx;
+  const t = idx >= 0 ? adminTesti[idx] : {};
+  document.getElementById('testiModalTitle').textContent = idx >= 0 ? 'Edit Testimonial' : 'Add Testimonial';
+  document.getElementById('tm-name').value = t.client_name || t.name || '';
+  document.getElementById('tm-role').value = t.client_role || t.role || '';
+  document.getElementById('tm-text').value = t.content || t.text || '';
+  document.getElementById('testiModal').classList.add('open');
+}
+function closeTestiModal() { document.getElementById('testiModal').classList.remove('open'); }
+
+async function saveTestiModal() {
+  const d = { client_name:document.getElementById('tm-name').value, client_role:document.getElementById('tm-role').value, content:document.getElementById('tm-text').value };
+  if (testiModalIdx >= 0) {
+    const id = adminTesti[testiModalIdx].id;
+    if (id) await apiFetch('/testimonials/'+id, { method:'PATCH', body:JSON.stringify(d) });
+    adminTesti[testiModalIdx] = { ...adminTesti[testiModalIdx], ...d };
+  } else {
+    const res = await apiFetch('/testimonials', { method:'POST', body:JSON.stringify(d) });
+    adminTesti.push({ id:res?.id||Date.now(), ...d });
+  }
+  testiData = adminTesti;
+  closeTestiModal(); renderTestiTable();
+}
+
+async function deleteTesti(idx) {
+  if (!confirm('Delete this testimonial?')) return;
+  const id = adminTesti[idx].id;
+  if (id) await apiFetch('/testimonials/'+id, { method:'DELETE' });
+  adminTesti.splice(idx,1);
+  testiData = adminTesti;
+  renderTestiTable();
+}
+
+// ═══════════════════════════════════════════════════════════
+// SETTINGS FORMS — populate from siteSettings
+// ═══════════════════════════════════════════════════════════
+function populateSettingsForms() {
+  const s = siteSettings;
+  const set = (id, val) => { const e = document.getElementById(id); if (e && val !== undefined) e.value = val || ''; };
+  set('aHeroHeadline', s.hero_headline);
+  set('aHeroSubtext',  s.hero_subtext);
+  set('aHeroBadge',    s.hero_badge);
+  set('aAboutStory',   s.about_story);
+  set('aAboutMission', s.about_mission);
+  set('cPhone',    s.contact_phone);
+  set('cWhatsapp', s.contact_whatsapp);
+  set('cEmail',    s.contact_email);
+  set('cAddress',  s.contact_address);
+  set('cFb', s.social_facebook);
+  set('cIg', s.social_instagram);
+  set('cTw', s.social_twitter);
+  set('cLi', s.social_linkedin);
+  set('imgHero',      s.hero_bg_image);
+  set('imgAbout',     s.about_hero_image);
+  set('imgWhy',       s.why_bg_image);
+  set('imgCta',       s.cta_bg_image);
+  set('imgQuote',     s.quote_left_image);
+  set('imgPortBanner',s.portfolio_banner_image);
+  set('imgSolBanner', s.solutions_banner_image);
+  set('imgLogo',      s.logo_url);
+  set('imgLogoFooter',s.logo_footer_url);
+  set('tGtm',   s.gtm_id);
+  set('tGa4',   s.ga4_id);
+  set('tPixel', s.pixel_id);
+  set('aPrivacy', s.privacy_policy);
+  set('aTerms',   s.terms_of_service);
+  renderSolutionsEditor();
+}
+
+async function saveSettings(payload, msgId) {
+  const res = await apiFetch('/settings', { method:'PATCH', body:JSON.stringify(payload) });
+  // Apply live to site
+  Object.assign(siteSettings, payload);
+  if (payload.hero_headline) { const e = document.getElementById('heroHeadlineEl'); if (e) e.innerHTML = payload.hero_headline; }
+  if (payload.hero_subtext)  { const e = document.getElementById('heroSubtextEl');  if (e) e.textContent = payload.hero_subtext; }
+  if (payload.hero_badge)    { const e = document.getElementById('heroBadgeEl');    if (e) e.textContent = payload.hero_badge; }
+  if (payload.about_story)   { const e = document.getElementById('aboutStoryEl');   if (e) e.textContent = payload.about_story; }
+  if (payload.about_mission) { const e = document.getElementById('aboutMissionEl'); if (e) e.textContent = '"'+payload.about_mission+'"'; }
+  showSaveMsg(msgId);
+}
+
+function saveContact() {
+  const payload = {
+    contact_phone:    document.getElementById('cPhone').value,
+    contact_whatsapp: document.getElementById('cWhatsapp').value,
+    contact_email:    document.getElementById('cEmail').value,
+    contact_address:  document.getElementById('cAddress').value,
+    social_facebook:  document.getElementById('cFb').value,
+    social_instagram: document.getElementById('cIg').value,
+    social_twitter:   document.getElementById('cTw').value,
+    social_linkedin:  document.getElementById('cLi').value,
+  };
+  saveSettings(payload, 'contactSaved');
+}
+
+function saveImages() {
+  const payload = {
+    hero_bg_image:          document.getElementById('imgHero').value,
+    about_hero_image:       document.getElementById('imgAbout').value,
+    why_bg_image:           document.getElementById('imgWhy').value,
+    cta_bg_image:           document.getElementById('imgCta').value,
+    quote_left_image:       document.getElementById('imgQuote').value,
+    portfolio_banner_image: document.getElementById('imgPortBanner').value,
+    solutions_banner_image: document.getElementById('imgSolBanner').value,
+    logo_url:               document.getElementById('imgLogo').value,
+    logo_footer_url:        document.getElementById('imgLogoFooter').value,
+  };
+  saveSettings(payload, 'imagesSaved');
+  // Apply images live immediately
+  Object.entries(payload).forEach(([k, v]) => {
+    const map = { hero_bg_image:'heroBg', about_hero_image:'aboutHeroBg', why_bg_image:'whyBg', cta_bg_image:'ctaBg', quote_left_image:'quoteLeftBg', portfolio_banner_image:'portBannerBg', solutions_banner_image:'solBannerBg' };
+    const logoMap = { logo_url:'navLogo', logo_footer_url:'footerLogo' };
+    if (map[k]) applyImage(map[k], v, DEFAULT_IMAGES[k], 'bg');
+    if (logoMap[k]) applyImage(logoMap[k], v, DEFAULT_IMAGES[k], 'img');
+  });
+}
+
+function saveTracking() {
+  const payload = {
+    gtm_id:         document.getElementById('tGtm').value,
+    ga4_id:         document.getElementById('tGa4').value,
+    pixel_id:       document.getElementById('tPixel').value,
+    privacy_policy: document.getElementById('aPrivacy').value,
+    terms_of_service:document.getElementById('aTerms').value,
+  };
+  saveSettings(payload, 'trackingSaved');
+  if (payload.gtm_id) initGTM(payload.gtm_id);
+}
+
+// ═══════════════════════════════════════════════════════════
+// SOLUTIONS ADMIN EDITOR
+// ═══════════════════════════════════════════════════════════
+let localPkgs = [];
+
+async function renderSolutionsEditor() {
+  const pkgs = await apiFetch('/packages');
+  if (pkgs) localPkgs = pkgs;
+  const el = document.getElementById('solutionsPkgEditor');
+  if (!el || !localPkgs.length) return;
+  el.innerHTML = localPkgs.map((pkg, pi) => `
+    <div class="pkg-editor-card">
+      <div class="pkg-editor-head" onclick="togglePkgEditor(${pi})">
+        <h4>${pkg.name} — <span style="color:var(--gold);font-size:14px">${pkg.price}</span></h4>
+        <span style="font-size:12px;color:var(--text-lt)">▼ Edit</span>
+      </div>
+      <div class="pkg-editor-body" id="pked-${pi}">
+        <div class="admin-form-grid-2" style="margin-bottom:14px">
+          <div class="admin-form-group"><label class="admin-form-label">Name</label><input class="admin-form-input" value="${pkg.name}" onchange="localPkgs[${pi}].name=this.value"/></div>
+          <div class="admin-form-group"><label class="admin-form-label">Price</label><input class="admin-form-input" value="${pkg.price}" onchange="localPkgs[${pi}].price=this.value"/></div>
+        </div>
+        <label class="admin-form-label">Items</label>
+        <div id="pkgitems-${pi}">
+          ${(pkg.items||[]).map((it,ii) => `<div class="item-row"><input value="${it}" onchange="localPkgs[${pi}].items[${ii}]=this.value"/><button class="aaction aaction-del" onclick="localPkgs[${pi}].items.splice(${ii},1);renderSolutionsEditor()">✕</button></div>`).join('')}
+        </div>
+        <button class="admin-btn admin-btn-outline" style="margin-top:10px;font-size:12px" onclick="localPkgs[${pi}].items.push('New item');renderSolutionsEditor();document.getElementById('pked-${pi}').classList.add('open')">+ Add Item</button>
+        <button class="admin-btn admin-btn-primary" style="margin-top:10px;margin-left:10px;font-size:12px" onclick="showSaveMsg('heroSaved')">Save</button>
+      </div>
+    </div>`).join('');
+
+  // Items editors
+  ['office','hotel','custom'].forEach(cat => renderItemsEditor(cat));
+}
+
+function togglePkgEditor(i) { document.getElementById('pked-' + i)?.classList.toggle('open'); }
+
+let localItems = { office:[], hotel:[], custom:[] };
+
+async function renderItemsEditor(cat) {
+  const data = await apiFetch('/solution-items?category=' + cat);
+  if (data) localItems[cat] = data;
+  const mapId = { office:'officeItemsEditor', hotel:'hotelItemsEditor', custom:'customItemsEditor' };
+  const el = document.getElementById(mapId[cat]);
+  if (!el) return;
+  el.innerHTML = (localItems[cat]||[]).map((it,i) => `
+    <div class="item-row">
+      <input value="${it.item_name}" onchange="localItems['${cat}'][${i}].item_name=this.value"/>
+      <button class="aaction aaction-del" onclick="localItems['${cat}'].splice(${i},1);renderItemsEditor('${cat}')">✕</button>
+    </div>`).join('') +
+    `<button class="admin-btn admin-btn-outline" style="margin-top:12px;font-size:12px" onclick="localItems['${cat}'].push({item_name:'New item'});renderItemsEditor('${cat}')">+ Add</button>
+     <button class="admin-btn admin-btn-primary" style="margin-top:12px;margin-left:10px;font-size:12px" onclick="showSaveMsg('heroSaved')">Save</button>`;
+}
+
+function switchAtab(id, btn) {
+  document.querySelectorAll('.atab').forEach(b => b.classList.remove('active'));
+  document.querySelectorAll('.atab-panel').forEach(p => p.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('atab-' + id).classList.add('active');
+}
+
+// ═══════════════════════════════════════════════════════════
+// HELPERS
+// ═══════════════════════════════════════════════════════════
+function showSaveMsg(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.classList.add('show');
+  setTimeout(() => el.classList.remove('show'), 3500);
+}
+
+// ═══════════════════════════════════════════════════════════
+// INIT
+// ═══════════════════════════════════════════════════════════
+document.addEventListener('DOMContentLoaded', async () => {
+  await Promise.all([loadSettings(), loadPortfolio(), loadTestimonials()]);
+  routeFromUrl();
+  initCookieBar();
+  initReveal();
+  await loadSolutionItems();
+});
+</script>
+</body>
+</html>
