@@ -45,6 +45,64 @@ router.post('/', requireAdmin, upload.single('image'), (req, res) => {
   res.json({ success: true, url, filename: req.file.filename });
 });
 
+// GET /api/upload/list  —  list all uploaded files
+router.get('/list', requireAdmin, (req, res) => {
+  const uploadDir = process.env.UPLOAD_DIR
+    ? path.resolve(process.env.UPLOAD_DIR)
+    : path.join(__dirname, '../uploads');
+
+  const ALLOWED_EXTS = new Set(['.jpg','.jpeg','.png','.webp','.gif','.svg']);
+  const BASE_URL = (process.env.BASE_URL || 'https://www.dahlakfurniture.com').replace(/\/$/, '');
+
+  function scanDir(dir, prefix = '') {
+    const results = [];
+    if (!fs.existsSync(dir)) return results;
+    fs.readdirSync(dir).forEach(file => {
+      const full = path.join(dir, file);
+      const rel  = prefix ? `${prefix}/${file}` : file;
+      if (fs.statSync(full).isDirectory()) {
+        results.push(...scanDir(full, rel));
+      } else if (ALLOWED_EXTS.has(path.extname(file).toLowerCase())) {
+        results.push({
+          name: file,
+          url:  `${BASE_URL}/uploads/${rel}`,
+          path: rel,
+          size: fs.statSync(full).size,
+        });
+      }
+    });
+    return results;
+  }
+
+  const files = scanDir(uploadDir).sort((a, b) => b.size - a.size);
+  return res.json({ files, total: files.length });
+});
+
+// DELETE /api/upload/:filename  —  delete an uploaded file
+router.delete('/:filename(*)', requireAdmin, (req, res) => {
+  const uploadDir = process.env.UPLOAD_DIR
+    ? path.resolve(process.env.UPLOAD_DIR)
+    : path.join(__dirname, '../uploads');
+
+  // Sanitise — prevent path traversal
+  const relPath = req.params.filename.replace(/\.\./g, '').replace(/^\/+/, '');
+  const fullPath = path.join(uploadDir, relPath);
+
+  // Must stay inside uploads dir
+  if (!fullPath.startsWith(uploadDir + path.sep) && fullPath !== uploadDir) {
+    return res.status(400).json({ error: 'Invalid path' });
+  }
+
+  if (!fs.existsSync(fullPath)) return res.status(404).json({ error: 'File not found' });
+
+  try {
+    fs.unlinkSync(fullPath);
+    return res.json({ success: true });
+  } catch (err) {
+    return res.status(500).json({ error: 'Could not delete file: ' + err.message });
+  }
+});
+
 // Error handler for multer
 router.use((err, req, res, next) => {
   if (err.code === 'LIMIT_FILE_SIZE') {

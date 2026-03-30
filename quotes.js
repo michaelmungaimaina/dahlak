@@ -91,12 +91,14 @@ router.post('/submit',
 
 // ─── ADMIN: Get all quotes ────────────────────────────────────────
 router.get('/', requireAdmin, async (req, res) => {
-  const { status, page = 1, limit = 50 } = req.query;
-  const offset = (parseInt(page) - 1) * parseInt(limit);
+  const status = req.query.status;
+  const page = Math.max(1, parseInt(req.query.page, 10) || 1);
+  const limit = Math.max(1, parseInt(req.query.limit, 10) || 50);
+  const offset = (page - 1) * limit;
 
   let where = '';
   const params = [];
-  if (status && status !== 'All') {
+  if (typeof status === 'string' && status && status !== 'All') {
     where = 'WHERE status = ?';
     params.push(status);
   }
@@ -104,12 +106,12 @@ router.get('/', requireAdmin, async (req, res) => {
   try {
     const [rows] = await db.execute(
       `SELECT * FROM quotes ${where} ORDER BY created_at DESC LIMIT ? OFFSET ?`,
-      [...params, parseInt(limit), offset]
+      [...params, limit, offset]
     );
     const [[{ total }]] = await db.execute(
       `SELECT COUNT(*) as total FROM quotes ${where}`, params
     );
-    res.json({ quotes: rows, total, page: parseInt(page), limit: parseInt(limit) });
+    res.json({ quotes: rows, total, page, limit });
   } catch (err) {
     console.error(err);
     res.status(500).json({ error: 'Database error' });

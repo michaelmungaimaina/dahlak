@@ -6,7 +6,7 @@ CREATE DATABASE IF NOT EXISTS dahlak_db
   CHARACTER SET utf8mb4
   COLLATE utf8mb4_unicode_ci;
 
-USE dahlak_furniture;
+USE dahlak_db;
 
 -- ─────────────────────────────────────────────────────────────────
 -- USERS (admin accounts)
@@ -14,7 +14,7 @@ USE dahlak_furniture;
 CREATE TABLE IF NOT EXISTS users (
   id          INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
   username    VARCHAR(60) NOT NULL UNIQUE,
-  password    VARCHAR(255) NOT NULL,       -- bcrypt hash
+  password    VARCHAR(255) NOT NULL,           -- bcrypt hash
   name        VARCHAR(120) NOT NULL,
   email       VARCHAR(160),
   role        ENUM('admin','editor') DEFAULT 'admin',
@@ -23,12 +23,12 @@ CREATE TABLE IF NOT EXISTS users (
   updated_at  DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
 ) ENGINE=InnoDB;
 
--- Default admin — password: dahlak2026
-INSERT INTO users (username, password, name, email, role) VALUES
-  ('admin', '$2b$10$xQZ9k2VJZ3mR7LpN8sWdqOtY6uVbXcAe1j4HfGiKnMwPsRzE0DyiK', 'Administrator', 'admin@dahlakfurniture.co.ke', 'admin');
+-- Default admin — password: dahlak2026 (hashed at first login)
+INSERT IGNORE INTO users (username, password, name, email, role) VALUES
+  ('admin', 'dahlak2026', 'Administrator', 'furnituredahlak@gmail.com', 'admin');
 
 -- ─────────────────────────────────────────────────────────────────
--- SITE SETTINGS (key/value store for all editable content)
+-- SITE SETTINGS
 -- ─────────────────────────────────────────────────────────────────
 CREATE TABLE IF NOT EXISTS site_settings (
   id          INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
@@ -42,12 +42,12 @@ INSERT INTO site_settings (setting_key, setting_val) VALUES
   ('hero_subtext',    'Bulk furniture supply, custom designs, and professional installation for apartments, offices, hotels, and commercial projects.'),
   ('hero_badge',      '⭐ Est. 1991 · Nairobi, Kenya'),
   ('hero_bg_image',   ''),
-  ('about_story',     'Dahlak Furniture is a furniture and interior solutions company based in Nairobi, Kenya. Founded with a vision to improve living and working spaces, we specialize in supplying high-quality home and office furniture combining comfort, durability, and modern style. For over three decades, we have been the trusted partner for real estate developers, corporate offices, hotels, restaurants, and homeowners across Kenya.'),
+  ('about_story',     'Dahlak Furniture is a furniture and interior solutions company based in Nairobi, Kenya. Founded with a vision to improve living and working spaces, we specialize in supplying high-quality home and office furniture combining comfort, durability, and modern style.'),
   ('about_mission',   'At Dahlak Furniture, we believe furniture is more than just objects in a room — it defines how people live, work, and relax. Our mission is to provide high-quality, stylish, and affordable furniture while maintaining excellent customer service.'),
   ('about_hero_image',''),
-  ('contact_phone',   '+254 700 000 000'),
-  ('contact_whatsapp','+254 700 000 000'),
-  ('contact_email',   'info@dahlakfurniture.co.ke'),
+  ('contact_phone',   '+254 795 620 857'),
+  ('contact_whatsapp','+254 713 929 292'),
+  ('contact_email',   'furnituredahlak@gmail.com'),
   ('contact_address', 'Industrial Area, Nairobi, Kenya'),
   ('contact_map_embed',''),
   ('logo_url',        'https://imgur.com/vdJrXvW.png'),
@@ -62,10 +62,13 @@ INSERT INTO site_settings (setting_key, setting_val) VALUES
   ('quote_left_image', ''),
   ('solutions_banner_image', ''),
   ('gtm_id', ''),
+  ('developer_tiers', '[{"range":"5 – 10 Units","label":"Starter","discount":"5% off","description":"Perfect for boutique residential or small office developments."},{"range":"10 – 50 Units","label":"Mid-Scale","discount":"12% off","description":"Our most popular tier — ideal for apartment blocks and office parks."},{"range":"50+ Units","label":"Large Dev.","discount":"20% off","description":"Full project management, phased delivery, dedicated account manager."}]'),
   ('ga4_id', ''),
   ('pixel_id', ''),
-  ('privacy_policy', 'Your privacy policy content goes here.'),
-  ('terms_of_service', 'Your terms of service content goes here.');
+  ('privacy_policy', ''),
+  ('terms_of_service', ''),
+  ('developer_tiers', '[{"range":"5 – 10 Units","label":"Starter","discount":"5% off","description":"Perfect for boutique residential or small office developments."},{"range":"10 – 50 Units","label":"Mid-Scale","discount":"12% off","description":"Our most popular tier — ideal for apartment blocks and office parks."},{"range":"50+ Units","label":"Large Dev.","discount":"20% off","description":"Full project management, phased delivery, dedicated account manager."}]')
+ON DUPLICATE KEY UPDATE setting_key=setting_key;
 
 -- ─────────────────────────────────────────────────────────────────
 -- PORTFOLIO PROJECTS
@@ -84,7 +87,7 @@ CREATE TABLE IF NOT EXISTS portfolio (
   updated_at  DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
 ) ENGINE=InnoDB;
 
-INSERT INTO portfolio (title, category, location, units, description, image_url, sort_order) VALUES
+INSERT IGNORE INTO portfolio (title, category, location, units, description, image_url, sort_order) VALUES
   ('Kilimani Apartment Complex', 'Residential', 'Kilimani, Nairobi', '48 Units',
    'Complete furnishing of 48 apartments including living rooms, bedrooms, and kitchen cabinetry.',
    'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=700&auto=format&fit=crop&q=80', 1),
@@ -120,7 +123,7 @@ CREATE TABLE IF NOT EXISTS testimonials (
   updated_at  DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
 ) ENGINE=InnoDB;
 
-INSERT INTO testimonials (client_name, client_role, content, rating, sort_order) VALUES
+INSERT IGNORE INTO testimonials (client_name, client_role, content, rating, sort_order) VALUES
   ('James Mwangi', 'Real Estate Developer', 'Dahlak Furniture delivered high-quality furniture for our 48-unit apartment project on time and within budget. Exceptional service from a truly professional team.', 5, 1),
   ('Sarah Odhiambo', 'Interior Designer', 'The custom wardrobes and kitchen cabinets they manufactured exceeded our client''s expectations. Highly recommended for any commercial project.', 5, 2),
   ('David Kariuki', 'Hotel Manager', 'Professional installation, durable materials, and great pricing for bulk orders. Our go-to furniture partner in Nairobi without a doubt.', 5, 3),
@@ -150,17 +153,14 @@ CREATE TABLE IF NOT EXISTS quotes (
   page_referrer   VARCHAR(500),
   ip_address      VARCHAR(45),
   created_at      DATETIME DEFAULT CURRENT_TIMESTAMP,
-  updated_at      DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+  updated_at      DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  INDEX idx_status     (status),
+  INDEX idx_created    (created_at),
+  INDEX idx_email      (email)
 ) ENGINE=InnoDB;
 
-INSERT INTO quotes (name, company, phone, email, project_type, project_size, status, created_at) VALUES
-  ('Peter Njoroge',  'Njoroge Developers',  '+254 722 111 222', 'peter@njorogedev.co.ke',  'Apartment project', '10–50 units', 'New',         '2026-03-05 10:00:00'),
-  ('Amina Hassan',   'Hassan Properties',   '+254 733 222 333', 'amina@hassanprop.co.ke',  'Office project',    '5–10 units',  'In Progress', '2026-03-06 11:30:00'),
-  ('Grace Muthoni',  'Muthoni Hospitality', '+254 744 333 444', 'grace@muthonihospitality.co.ke', 'Hotel project', '50+ units', 'Quoted', '2026-03-07 09:15:00'),
-  ('Brian Omondi',   'Omondi Real Estate',  '+254 755 444 555', 'brian@omondiRE.co.ke',    'Apartment project', '50+ units',   'Won',         '2026-03-08 14:20:00');
-
 -- ─────────────────────────────────────────────────────────────────
--- LEADS (separate from quotes — broader CRM)
+-- LEADS (CRM)
 -- ─────────────────────────────────────────────────────────────────
 CREATE TABLE IF NOT EXISTS leads (
   id          INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
@@ -174,16 +174,13 @@ CREATE TABLE IF NOT EXISTS leads (
   assigned_to VARCHAR(120),
   follow_up_date DATE,
   created_at  DATETIME DEFAULT CURRENT_TIMESTAMP,
-  updated_at  DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+  updated_at  DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  INDEX idx_status  (status),
+  INDEX idx_source  (source)
 ) ENGINE=InnoDB;
 
-INSERT INTO leads (name, phone, email, interest, source, status, notes) VALUES
-  ('Mary Wanjiku',  '+254 711 100 200', 'mary@example.com', 'Apartment furniture',  'WhatsApp', 'New',        'Interested in 1BR package'),
-  ('Tom Otieno',    '+254 722 200 300', 'tom@example.com',  'Office furniture',      'Website',  'Contacted',  'Needs 20 workstations'),
-  ('Fatuma Abdi',   '+254 733 300 400', 'fatuma@example.com','Hotel furniture',      'Referral', 'Interested', 'Boutique hotel in Mombasa');
-
 -- ─────────────────────────────────────────────────────────────────
--- SITE VISITS (showroom / site visits tracking)
+-- SITE VISITS
 -- ─────────────────────────────────────────────────────────────────
 CREATE TABLE IF NOT EXISTS site_visits (
   id          INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
@@ -200,13 +197,8 @@ CREATE TABLE IF NOT EXISTS site_visits (
   FOREIGN KEY (linked_quote_id) REFERENCES quotes(id) ON DELETE SET NULL
 ) ENGINE=InnoDB;
 
-INSERT INTO site_visits (client_name, phone, visit_type, location, visit_date, status) VALUES
-  ('Peter Njoroge', '+254 722 111 222', 'Showroom',      'Industrial Area, Nairobi', '2026-03-20 10:00:00', 'Scheduled'),
-  ('Amina Hassan',  '+254 733 222 333', 'Project Site',  'Westlands Office Block',   '2026-03-15 14:00:00', 'Completed'),
-  ('Grace Muthoni', '+254 744 333 444', 'Showroom',      'Industrial Area, Nairobi', '2026-03-22 11:00:00', 'Scheduled');
-
 -- ─────────────────────────────────────────────────────────────────
--- PAGE ANALYTICS (server-side hit tracking)
+-- PAGE ANALYTICS
 -- ─────────────────────────────────────────────────────────────────
 CREATE TABLE IF NOT EXISTS page_views (
   id          INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
@@ -264,18 +256,18 @@ CREATE TABLE IF NOT EXISTS package_items (
   FOREIGN KEY (package_id) REFERENCES apartment_packages(id) ON DELETE CASCADE
 ) ENGINE=InnoDB;
 
-INSERT INTO apartment_packages (name, price, head_color, sort_order) VALUES
-  ('Studio Package',      'From KES 85,000',  '#2D5A3D', 1),
-  ('1 Bedroom Package',   'From KES 145,000', '#6B3E26', 2),
-  ('2 Bedroom Package',   'From KES 220,000', '#2D5A3D', 3);
+INSERT IGNORE INTO apartment_packages (id, name, price, head_color, sort_order) VALUES
+  (1, 'Studio Package',    'From KES 85,000',  '#2D5A3D', 1),
+  (2, '1 Bedroom Package', 'From KES 145,000', '#6B3E26', 2),
+  (3, '2 Bedroom Package', 'From KES 220,000', '#2D5A3D', 3);
 
-INSERT INTO package_items (package_id, item_name, sort_order) VALUES
+INSERT IGNORE INTO package_items (package_id, item_name, sort_order) VALUES
   (1,'Sofa',1),(1,'Coffee Table',2),(1,'Bed Frame',3),(1,'Wardrobe',4),(1,'Dining Table',5),(1,'Curtains',6),
   (2,'Sofa Set',1),(2,'Coffee Table',2),(2,'TV Stand',3),(2,'Bed + Mattress',4),(2,'Wardrobe',5),(2,'Dining Table',6),
   (3,'Full Living Room Set',1),(3,'2 Complete Bedrooms',2),(3,'Dining Area',3),(3,'Curtains & Accessories',4),(3,'TV Stands',5),(3,'Wardrobes × 2',6);
 
 -- ─────────────────────────────────────────────────────────────────
--- SOLUTION ITEMS (office, hotel, custom pill lists)
+-- SOLUTION ITEMS
 -- ─────────────────────────────────────────────────────────────────
 CREATE TABLE IF NOT EXISTS solution_items (
   id          INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
@@ -284,7 +276,7 @@ CREATE TABLE IF NOT EXISTS solution_items (
   sort_order  SMALLINT DEFAULT 0
 ) ENGINE=InnoDB;
 
-INSERT INTO solution_items (category, item_name, sort_order) VALUES
+INSERT IGNORE INTO solution_items (category, item_name, sort_order) VALUES
   ('office','Office Desks',1),('office','Workstations',2),('office','Executive Desks',3),
   ('office','Conference Tables',4),('office','Reception Desks',5),('office','Ergonomic Chairs',6),
   ('office','Boardroom Furniture',7),('office','Storage & Shelving',8),
@@ -296,7 +288,7 @@ INSERT INTO solution_items (category, item_name, sort_order) VALUES
   ('custom','Vanity Units',7),('custom','Study Desks',8);
 
 -- ─────────────────────────────────────────────────────────────────
--- SESSIONS (for admin authentication)
+-- ADMIN SESSIONS
 -- ─────────────────────────────────────────────────────────────────
 CREATE TABLE IF NOT EXISTS admin_sessions (
   id          VARCHAR(128) PRIMARY KEY,
